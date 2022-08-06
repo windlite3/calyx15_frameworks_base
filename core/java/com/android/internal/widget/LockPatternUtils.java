@@ -22,8 +22,6 @@ import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_NUMERIC;
 import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_NUMERIC_COMPLEX;
 import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_SOMETHING;
 import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_UNSPECIFIED;
-import static android.security.Flags.reportPrimaryAuthAttempts;
-import static android.security.Flags.shouldTrustManagerListenForPrimaryAuth;
 
 import android.annotation.IntDef;
 import android.annotation.NonNull;
@@ -416,9 +414,7 @@ public class LockPatternUtils {
             return;
         }
         getDevicePolicyManager().reportFailedPasswordAttempt(userId);
-        if (!reportPrimaryAuthAttempts() || !shouldTrustManagerListenForPrimaryAuth()) {
-            getTrustManager().reportUnlockAttempt(/* authenticated= */ false, userId);
-        }
+        getTrustManager().reportUnlockAttempt(false /* authenticated */, userId);
     }
 
     @UnsupportedAppUsage
@@ -427,9 +423,7 @@ public class LockPatternUtils {
             return;
         }
         getDevicePolicyManager().reportSuccessfulPasswordAttempt(userId);
-        if (!reportPrimaryAuthAttempts() || !shouldTrustManagerListenForPrimaryAuth()) {
-            getTrustManager().reportUnlockAttempt(/* authenticated= */ true, userId);
-        }
+        getTrustManager().reportUnlockAttempt(true /* authenticated */, userId);
     }
 
     public void reportPasswordLockout(int timeoutMs, int userId) {
@@ -452,21 +446,6 @@ public class LockPatternUtils {
         }
         return getDevicePolicyManager().getMaximumFailedPasswordsForWipe(
                 null /* componentName */, userId);
-    }
-
-    /**
-     * Save the current password data to the repair mode file.
-     *
-     * @return true if success or false otherwise.
-     */
-    public boolean writeRepairModeCredential(int userId) {
-        throwIfCalledOnMainThread();
-        try {
-            return getLockSettings().writeRepairModeCredential(userId);
-        } catch (RemoteException re) {
-            Log.e(TAG, "Failed to write repair mode credential", re);
-            return false;
-        }
     }
 
     /**
@@ -1231,6 +1210,11 @@ public class LockPatternUtils {
     @UnsupportedAppUsage
     public boolean getPowerButtonInstantlyLocks(int userId) {
         return getBoolean(LOCKSCREEN_POWER_BUTTON_INSTANTLY_LOCKS, true, userId);
+    }
+
+    @UnsupportedAppUsage
+    public boolean getPowerButtonInstantlyLocks(int userId, boolean defaultValue) {
+        return getBoolean(LOCKSCREEN_POWER_BUTTON_INSTANTLY_LOCKS, defaultValue, userId);
     }
 
     public boolean isPowerButtonInstantlyLocksEverChosen(int userId) {
