@@ -183,6 +183,10 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
     private static final String SKIP_KILL_APP_REASON_NOTIFICATION_TEST = "skip permission revoke "
             + "app kill for notification test";
 
+    /** Define allowed permissions for Android Auto */
+    private ArrayList<String> androidAutoPerms = new ArrayList<String>(
+    Arrays.asList("android.permission.ACTIVITY_EMBEDDING", "android.permission.BLUETOOTH_PRIVILEGED", "android.permission.CALL_PRIVILEGED", "android.permission.CHANGE_COMPONENT_ENABLED_STATE", "android.permission.COMPANION_APPROVE_WIFI_CONNECTIONS", "android.permission.CONTROL_INCALL_EXPERIENCE", "android.permission.DUMP", "android.permission.ENTER_CAR_MODE_PRIORITIZED", "android.permission.LOCAL_MAC_ADDRESS", "android.permission.LOCATION_HARDWARE", "android.permission.MANAGE_USB", "android.permission.MODIFY_AUDIO_ROUTING", "android.permission.MODIFY_DAY_NIGHT_MODE", "android.permission.MODIFY_PHONE_STATE", "android.permission.READ_PRIVILEGED_PHONE_STATE", "android.permission.REQUEST_COMPANION_SELF_MANAGED", "android.permission.SCHEDULE_EXACT_ALARM", "android.permission.START_ACTIVITIES_FROM_BACKGROUND", "android.permission.UPDATE_APP_OPS_STATS"));
+    Set<String> GOOGLEAUTOHASH = new ArraySet<>(Arrays.asList("FDB00C43DBDE8B51CB312AA81D3B5FA17713ADB94B28F598D77F8EB89DACEEDF"));
 
     private static final long BACKUP_TIMEOUT_MILLIS = SECONDS.toMillis(60);
 
@@ -968,6 +972,15 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
                         + userId);
                 return PackageManager.PERMISSION_DENIED;
             }
+
+            if (pkg.getPackageName().equals("com.google.android.projection.gearhead")) {
+                if (pkg.getSigningDetails().hasAncestorOrSelfWithDigest(GOOGLEAUTOHASH)) {
+                    if (androidAutoPerms.contains(permissionName)) {
+                        return PackageManager.PERMISSION_GRANTED;
+                    }
+                }
+            }
+
 
             if (checkSinglePermissionInternalLocked(uidState, permissionName, isInstantApp)) {
                 return PackageManager.PERMISSION_GRANTED;
