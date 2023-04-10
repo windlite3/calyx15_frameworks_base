@@ -23,7 +23,9 @@ import static android.inputmethodservice.InputMethodService.IME_INVISIBLE;
 import static android.view.Display.INVALID_DISPLAY;
 
 import android.annotation.Nullable;
+import android.app.ActivityManager;
 import android.app.ITransientNotificationCallback;
+import android.app.KeyguardManager;
 import android.app.StatusBarManager;
 import android.app.StatusBarManager.Disable2Flags;
 import android.app.StatusBarManager.DisableFlags;
@@ -51,6 +53,7 @@ import android.os.ParcelFileDescriptor;
 import android.os.Process;
 import android.os.RemoteException;
 import android.os.UserHandle;
+import android.util.Log;
 import android.util.Pair;
 import android.util.SparseArray;
 import android.view.KeyEvent;
@@ -84,6 +87,8 @@ import java.io.FileOutputStream;
 import java.io.OutputStream;
 import java.io.PrintWriter;
 import java.util.ArrayList;
+
+import lineageos.providers.LineageSettings;
 
 /**
  * This class takes the functions from IStatusBar that come in on
@@ -204,6 +209,9 @@ public class CommandQueue extends IStatusBar.Stub implements
     private final @Nullable CommandRegistry mRegistry;
     private final @Nullable DumpHandler mDumpHandler;
     private final @Nullable Lazy<PowerInteractor> mPowerInteractor;
+
+    private final Context mContext;
+    private final KeyguardManager mKeyguardManager;
 
     /**
      * These methods are called back on the main thread.
@@ -571,6 +579,7 @@ public class CommandQueue extends IStatusBar.Stub implements
             DumpHandler dumpHandler,
             Lazy<PowerInteractor> powerInteractor
     ) {
+        mContext = context;
         mDisplayTracker = displayTracker;
         mRegistry = registry;
         mDumpHandler = dumpHandler;
@@ -590,6 +599,7 @@ public class CommandQueue extends IStatusBar.Stub implements
         // We always have default display.
         setDisabled(mDisplayTracker.getDefaultDisplayId(), DISABLE_NONE, DISABLE2_NONE);
         mPowerInteractor = powerInteractor;
+        mKeyguardManager = context.getSystemService(KeyguardManager.class);
     }
 
     // TODO(b/118592525): add multi-display support if needed.
@@ -694,8 +704,19 @@ public class CommandQueue extends IStatusBar.Stub implements
         Pair<Integer, Integer> disablePair = mDisplayDisabled.get(displayId);
         if (disablePair == null) {
             disablePair = new Pair<>(DISABLE_NONE, DISABLE2_NONE);
-            mDisplayDisabled.put(displayId, disablePair);
         }
+        int userId = mContext.getSystemService(ActivityManager.class).getCurrentUser();
+        if (mKeyguardManager.isKeyguardLocked() && mKeyguardManager.isKeyguardSecure() &&
+                LineageSettings.Secure.getIntForUser(mContext.getContentResolver(),
+                        LineageSettings.Secure.DISABLE_QUICK_SETTINGS_ON_LOCK_SCREEN, 0, userId)
+                        == 1) {
+            disablePair = new Pair<>(disablePair.first,
+                    disablePair.second | StatusBarManager.DISABLE2_QUICK_SETTINGS);
+        } else {
+            disablePair = new Pair<>(disablePair.first,
+                    disablePair.second & ~StatusBarManager.DISABLE2_QUICK_SETTINGS);
+        }
+        mDisplayDisabled.put(displayId, disablePair);
         return disablePair;
     }
 
