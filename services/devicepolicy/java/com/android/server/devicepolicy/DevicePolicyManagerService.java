@@ -575,6 +575,8 @@ import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
+import lineageos.providers.LineageSettings;
+
 /**
  * Implementation of the device policy APIs.
  */
@@ -5793,7 +5795,10 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
             ActiveAdmin admin = (who != null)
                     ? getActiveAdminUncheckedLocked(who, userHandle, parent)
                     : getAdminWithMinimumFailedPasswordsForWipeLocked(userHandle, parent);
-            return admin != null ? admin.maximumFailedPasswordsForWipe : 0;
+            return admin != null ? admin.maximumFailedPasswordsForWipe
+                    : LineageSettings.Secure.getIntForUser(mContext.getContentResolver(),
+                            LineageSettings.Secure.MAXIMUM_FAILED_PASSWORDS_FOR_WIPE, 0,
+                            userHandle);
         }
     }
 
@@ -5810,7 +5815,10 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
         synchronized (getLockObject()) {
             ActiveAdmin admin = getAdminWithMinimumFailedPasswordsForWipeLocked(
                     userHandle, parent);
-            return admin != null ? getUserIdToWipeForFailedPasswords(admin) : UserHandle.USER_NULL;
+            return admin != null ? getUserIdToWipeForFailedPasswords(admin) :
+                    LineageSettings.Secure.getIntForUser(mContext.getContentResolver(),
+                            LineageSettings.Secure.MAXIMUM_FAILED_PASSWORDS_FOR_WIPE, 0,
+                            userHandle) == 0 ? UserHandle.USER_NULL : userHandle;
         }
     }
 
@@ -8363,7 +8371,10 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
                     strictestAdmin = getAdminWithMinimumFailedPasswordsForWipeLocked(
                             userHandle, /* parent= */ false);
                     int max = strictestAdmin != null
-                            ? strictestAdmin.maximumFailedPasswordsForWipe : 0;
+                            ? strictestAdmin.maximumFailedPasswordsForWipe
+                            : LineageSettings.Secure.getIntForUser(mContext.getContentResolver(),
+                                    LineageSettings.Secure.MAXIMUM_FAILED_PASSWORDS_FOR_WIPE, 0,
+                                    userHandle);
 
                     if (max > 0 && policy.mFailedPasswordAttempts >= max) {
                         wipeData = true;
@@ -11149,7 +11160,7 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
         if (mOwners.hasDeviceOwner()) {
             return false;
         }
-        
+
         final ComponentName profileOwner = getProfileOwnerAsUser(userId);
         if (profileOwner == null) {
             return false;
@@ -11158,7 +11169,7 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
         if (isManagedProfile(userId)) {
             return false;
         }
-        
+
         return true;
     }
     private void enforceCanQueryLockTaskLocked(ComponentName who, String callerPackageName) {
@@ -24481,7 +24492,7 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
             }
         });
     }
-    
+
     private void migrateUserControlDisabledPackagesLocked() {
         Binder.withCleanCallingIdentity(() -> {
             List<UserInfo> users = mUserManager.getUsers();
