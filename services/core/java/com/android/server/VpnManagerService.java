@@ -894,7 +894,8 @@ public class VpnManagerService extends IVpnManager.Stub {
 
             vpn.refreshPlatformVpnAppExclusionList();
 
-            if (vpn.isGlobalVpn()) {
+            if (TextUtils.equals(vpn.getPackage(), packageName) && userId == UserHandle.USER_SYSTEM
+                    && vpn.isGlobalVpn()) {
                 LineageSettings.Global.putString(mContext.getContentResolver(),
                         LineageSettings.Global.GLOBAL_VPN_APP, "");
             }
