@@ -22,6 +22,30 @@
       },
       "revId": "433df4e189fafb362fbafc204ad2e28760ca831c",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d34b2413_555c69e9",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerificationUtils.kt",
+        "patchSetId": 10
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-10-25T15:36:26Z",
+      "side": 1,
+      "message": "They currently do. Will upload a new PS dealing with that",
+      "parentUuid": "1a420f79_d5835cfc",
+      "range": {
+        "startLine": 97,
+        "startChar": 16,
+        "endLine": 97,
+        "endChar": 58
+      },
+      "revId": "433df4e189fafb362fbafc204ad2e28760ca831c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
