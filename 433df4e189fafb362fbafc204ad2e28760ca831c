@@ -46,6 +46,30 @@
       },
       "revId": "433df4e189fafb362fbafc204ad2e28760ca831c",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92b392c4_383acf0d",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerificationUtils.kt",
+        "patchSetId": 10
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-10-25T16:30:02Z",
+      "side": 1,
+      "message": "Ultimately it shouldn\u0027t matter since the value should be overwritten by the new package taking the old UID. I tried registering a receiver for UID_REMOVED locally. Receivers can\u0027t be registered by receivers (3 of the entry points to this application are through receivers). Registering it only with the application context worked (had a couple ANRs but I think that\u0027s due to my attaching a debugger) but leaves UIDs in the map that may have been removed, at least temporarily, in the case where the entry point was a receiver.\nIf there\u0027s no qualms with using the implementation in the current PS keeping in mind in mind that UIDs remain if removed but should be overwritten if taken over by another app, we should be ok",
+      "parentUuid": "d34b2413_555c69e9",
+      "range": {
+        "startLine": 97,
+        "startChar": 16,
+        "endLine": 97,
+        "endChar": 58
+      },
+      "revId": "433df4e189fafb362fbafc204ad2e28760ca831c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
