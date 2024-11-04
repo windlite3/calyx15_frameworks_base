@@ -52,6 +52,24 @@
       "parentUuid": "5aaf50ab_1e872a7d",
       "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb0051ff_1948cfd3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-04T20:31:50Z",
+      "side": 1,
+      "message": "Typically it *does* only run once, but during a restore, it may run again, which is *never* what we want and wasn\u0027t considered when implementing the migration.\n\nRather than a full revert, we could add `!forRestore` to the condition that decides whether to call `migrateToPolicyRejectAll`, and it should also solve this in a way that would work for LineageOS.",
+      "parentUuid": "6a901846_9f4e4739",
+      "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
