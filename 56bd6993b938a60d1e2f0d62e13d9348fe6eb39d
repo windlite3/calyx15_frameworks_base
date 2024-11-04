@@ -34,6 +34,24 @@
       "parentUuid": "fe657af7_c520fed9",
       "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a901846_9f4e4739",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-11-04T20:13:43Z",
+      "side": 1,
+      "message": "This \"fix\" will not work for LineageOS, since there is no guaranteed upgrade path. One can upgrade from 17.1 all the way to 22.0, skipping updates in between.\n\nA different way would be required to guarantee that the migration only happens once (a prop? a setting?)",
+      "parentUuid": "5aaf50ab_1e872a7d",
+      "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
