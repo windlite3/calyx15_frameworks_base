@@ -16,6 +16,24 @@
       "message": "The intent here, I think, is to remove the POLICY_REJECT_ALL migration. Given our enforcement of upgrade paths through SystemUpdater, we believe that before anyone would reach this code in which we\u0027ve removed the migration, they would have already *undergone* the migration - so, this change asserts that it\u0027s not needed in the latest versions of CalyxOS.\n\nI feel weird about removing the LINEAGE_VERSION attributes, though. Do they need to be removed? Doesn\u0027t seem correct...",
       "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5aaf50ab_1e872a7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-04T16:10:30Z",
+      "side": 1,
+      "message": "Unresolving :/",
+      "parentUuid": "fe657af7_c520fed9",
+      "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
