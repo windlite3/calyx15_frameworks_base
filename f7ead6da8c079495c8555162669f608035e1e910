@@ -22,6 +22,30 @@
       },
       "revId": "f7ead6da8c079495c8555162669f608035e1e910",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51b6f4fe_8c2b9191",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3167,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-04T20:26:21Z",
+      "side": 1,
+      "message": "fixup here: https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/32096",
+      "parentUuid": "4c5b9128_5f223ba0",
+      "range": {
+        "startLine": 3162,
+        "startChar": 0,
+        "endLine": 3167,
+        "endChar": 9
+      },
+      "revId": "f7ead6da8c079495c8555162669f608035e1e910",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ],
   "submitRequirementResults": [
