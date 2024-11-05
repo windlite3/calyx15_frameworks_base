@@ -34,14 +34,12 @@ import android.content.pm.ResolveInfo;
 import android.content.res.Resources;
 import android.media.AudioManager;
 import android.net.ConnectivityManager;
-import android.net.INetworkPolicyListener;
 import android.net.Network;
 import android.net.NetworkCapabilities;
-import android.net.NetworkPolicyManager;
+import android.os.Binder;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.RemoteException;
-import android.os.ServiceManager;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.provider.Settings.Global;
@@ -172,7 +170,6 @@ public class PhoneStatusBarPolicy
     private final RingerModeTracker mRingerModeTracker;
     private final PrivacyLogger mPrivacyLogger;
     private final ConnectivityManager mConnectivityManager;
-    private final NetworkPolicyManager mNetworkPolicyManager;
 
     private boolean mZenVisible;
     private boolean mVibrateVisible;
@@ -242,7 +239,6 @@ public class PhoneStatusBarPolicy
         mPrivacyLogger = privacyLogger;
         mJavaAdapter = javaAdapter;
         mConnectivityManager = context.getSystemService(ConnectivityManager.class);
-        mNetworkPolicyManager = context.getSystemService(NetworkPolicyManager.class);
 
         mSlotCast = resources.getString(com.android.internal.R.string.status_bar_cast);
         mSlotConnectedDisplay = resources.getString(
@@ -293,8 +289,6 @@ public class PhoneStatusBarPolicy
 
         // listen for user / profile change.
         mUserTracker.addCallback(mUserSwitchListener, mMainExecutor);
-
-        mNetworkPolicyManager.registerListener(mNetworkPolicyListener);
 
         // TTY status
         updateTTY();
@@ -651,7 +645,7 @@ public class PhoneStatusBarPolicy
                             mHandler);
                 }
                 final boolean isRestricted =
-                        mNetworkPolicyManager.isUidNetworkingBlocked(uid, false /*meteredNetwork*/);
+                        mConnectivityManager.isUidNetworkingBlocked(uid, false /*meteredNetwork*/);
                 boolean isLauncher = false;
                 List<ResolveInfo> homeActivities =
                         mContext.getPackageManager().queryIntentActivitiesAsUser(
@@ -692,15 +686,12 @@ public class PhoneStatusBarPolicy
                         @NonNull NetworkCapabilities networkCapabilities) {
                     mHandler.post(() -> updateFirewall());
                 }
-            };
 
-    private final INetworkPolicyListener mNetworkPolicyListener =
-            new NetworkPolicyManager.Listener() {
-        @Override
-        public void onUidPoliciesChanged(int uid, int uidPolicies) {
-            mHandler.post(() -> updateFirewall());
-        }
-    };
+                @Override
+                public void onBlockedStatusChanged(@NonNull Network network, int blocked) {
+                    mHandler.post(() -> updateFirewall());
+                }
+            };
 
     private final UserTracker.Callback mUserSwitchListener =
             new UserTracker.Callback() {
