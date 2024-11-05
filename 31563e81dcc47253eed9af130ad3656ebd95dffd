@@ -22,6 +22,30 @@
       },
       "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d55cb579_9f57f0c9",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-05T15:25:38Z",
+      "side": 1,
+      "message": "Worst case, we keep the change below but keep calling the network policy manager for this particular call",
+      "parentUuid": "cdec9e3c_ac0b74d1",
+      "range": {
+        "startLine": 648,
+        "startChar": 24,
+        "endLine": 648,
+        "endChar": 98
+      },
+      "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
