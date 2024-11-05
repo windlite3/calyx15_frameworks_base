@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdec9e3c_ac0b74d1",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-05T15:24:44Z",
+      "side": 1,
+      "message": "`denied  { search } for  name\u003d\"/\" dev\u003d\"bpf\" ino\u003d1 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:fs_bpf:s0 tclass\u003ddir permissive\u003d0 app\u003dcom.android.systemui`\n\nFails due to these neverallows?\nhttps://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/network_stack.te;l\u003d81?q\u003dfs_bpf_net_shared%20file:.te",
+      "range": {
+        "startLine": 648,
+        "startChar": 24,
+        "endLine": 648,
+        "endChar": 98
+      },
+      "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
