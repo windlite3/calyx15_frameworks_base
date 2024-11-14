@@ -16,6 +16,40 @@
       "message": "Should register a content observer",
       "revId": "b14b9999bbc3f9e867f8398018f13a70f6f5a8aa",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9fb938f_a580d432",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-14T17:56:41Z",
+      "side": 1,
+      "message": "I know that this utilizes an underlying upstream feature, but the way this works *feels* glitchy to me, seeing the empty pulldown. It would be very confusing for users if we e.g. seamlessly migrated to this behavior from the previous disable-interaction behavior. But as long as users have to turn this on themselves, and they know what it does, I don\u0027t have a problem with it.",
+      "revId": "b14b9999bbc3f9e867f8398018f13a70f6f5a8aa",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0221c453_1885efca",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/CommandQueue.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 707,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-14T17:56:41Z",
+      "side": 1,
+      "message": "User 0\u0027s setting affects the whole device, but this is a secure setting. If this is supposed to be per-user, then this needs to use `getIntForUser` like [this change](https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/32374) does. If it\u0027s not supposed to be per-user, maybe it should be a global setting.",
+      "revId": "b14b9999bbc3f9e867f8398018f13a70f6f5a8aa",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
