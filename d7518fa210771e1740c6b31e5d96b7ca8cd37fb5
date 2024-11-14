@@ -16,6 +16,24 @@
       "message": "Could this be named something less generic, e.g. `mUserSwitcherSettingsObserver`?",
       "revId": "d7518fa210771e1740c6b31e5d96b7ca8cd37fb5",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "268af6c1_167b033f",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/KeyguardStatusBarViewController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-14T21:13:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db8f1149_5f765c09",
+      "revId": "d7518fa210771e1740c6b31e5d96b7ca8cd37fb5",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
