@@ -50,6 +50,24 @@
       "message": "User 0\u0027s setting affects the whole device, but this is a secure setting. If this is supposed to be per-user, then this needs to use `getIntForUser` like [this change](https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/32374) does. If it\u0027s not supposed to be per-user, maybe it should be a global setting.",
       "revId": "b14b9999bbc3f9e867f8398018f13a70f6f5a8aa",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17d3b630_3589d292",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/CommandQueue.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 707,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-14T21:06:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0221c453_1885efca",
+      "revId": "b14b9999bbc3f9e867f8398018f13a70f6f5a8aa",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
