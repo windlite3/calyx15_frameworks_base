@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "621bf95e_80e68202",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-14T17:57:34Z",
+      "side": 1,
+      "message": "See https://review.calyxos.org/c/CalyxOS/platform_calyx-sdk/+/32376/comments/45af56d7_d4b39321",
+      "revId": "c0f28402e62e2ef5ec840fe712547652fd8efb01",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
