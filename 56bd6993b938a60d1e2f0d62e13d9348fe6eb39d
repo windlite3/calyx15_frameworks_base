@@ -70,6 +70,24 @@
       "parentUuid": "6a901846_9f4e4739",
       "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d7dd2bf_7db4741b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-15T20:04:45Z",
+      "side": 1,
+      "message": "There have been times where we\u0027ve applied fixes differently between projects and there have been times where we\u0027ve blocked and ensure fixes were the same between projects. Personally, I want to have the least amount of effectively dead code present here. In our case, since we don\u0027t support migration from very old builds to new ones directly, I don\u0027t see a case where we\u0027d break something for such users. But currently users restoring backups from such old builds will break their networking which is what this fix addresses. Part of the problem here is that this migration isn\u0027t handled in the settings provider using that mechanism. But it was done here since it\u0027s the only place it could be done",
+      "parentUuid": "fb0051ff_1948cfd3",
+      "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
