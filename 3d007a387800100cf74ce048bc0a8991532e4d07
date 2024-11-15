@@ -16,6 +16,24 @@
       "message": "Does this work?\n\nDoes it make the link verification situation better?",
       "revId": "3d007a387800100cf74ce048bc0a8991532e4d07",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af0589d0_c68ae539",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-15T20:23:01Z",
+      "side": 1,
+      "message": "I didn\u0027t notice anything better or worse. I just didn\u0027t understand why it was not being used and noticed it was disabled by default and nothing in our system was enabling it. I don\u0027t know enough about what the differences are between the versions to know what to test against (and afaict there are no unit tests in this package)",
+      "parentUuid": "c07ef24e_2f3047f6",
+      "revId": "3d007a387800100cf74ce048bc0a8991532e4d07",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
