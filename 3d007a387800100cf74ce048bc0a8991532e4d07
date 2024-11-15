@@ -34,6 +34,24 @@
       "parentUuid": "c07ef24e_2f3047f6",
       "revId": "3d007a387800100cf74ce048bc0a8991532e4d07",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30eb4a5b_18c0b948",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-11-15T21:58:03Z",
+      "side": 1,
+      "message": "In this case, since it\u0027s used for link verification which has been broken in AOSP for ages now - just seeing if this makes it better for apps would do and be good enough reason to merge this.\n\nhttps://developer.android.com/training/app-links/verify-android-applinks#manual-verification",
+      "parentUuid": "af0589d0_c68ae539",
+      "revId": "3d007a387800100cf74ce048bc0a8991532e4d07",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
