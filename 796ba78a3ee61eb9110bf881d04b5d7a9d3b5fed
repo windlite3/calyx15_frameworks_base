@@ -16,6 +16,24 @@
       "message": "What\u0027s this do?",
       "revId": "796ba78a3ee61eb9110bf881d04b5d7a9d3b5fed",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36cc4e53_f5b93f89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-15T20:29:15Z",
+      "side": 1,
+      "message": "In part it deals with using the proper callback for what is read synchronously (now both are reading/reacting to blocked status rather than UID policies alone).\nOtherwise, the other part came from noticing that https://cs.android.com/android/platform/superproject/main/+/main:packages/modules/Connectivity/service/src/com/android/server/ConnectivityService.java;l\u003d2352;drc\u003df7adba55097a80b2bb494d3173639f2b83c1ed8e;bpv\u003d0;bpt\u003d1 disregards NetworkPolicyManager\u0027s values and instead reads from ConnectivityManager since V",
+      "parentUuid": "005c0b38_b7b28fc0",
+      "revId": "796ba78a3ee61eb9110bf881d04b5d7a9d3b5fed",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
