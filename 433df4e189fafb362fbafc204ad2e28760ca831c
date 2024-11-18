@@ -70,6 +70,30 @@
       },
       "revId": "433df4e189fafb362fbafc204ad2e28760ca831c",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "60b5cc64_35537789",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerificationUtils.kt",
+        "patchSetId": 10
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-18T15:58:37Z",
+      "side": 1,
+      "message": "https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/core/java/com/android/server/pm/AppIdSettingMap.java;l\u003d137;drc\u003d1cce66c0004230c737a7ef3bbc1559015d83eaa6;bpv\u003d0;bpt\u003d1 is also in memory which should mean a UID cannot be reused during a same boot session in which case this list behaves the same way and should be safe",
+      "parentUuid": "92b392c4_383acf0d",
+      "range": {
+        "startLine": 97,
+        "startChar": 16,
+        "endLine": 97,
+        "endChar": 58
+      },
+      "revId": "433df4e189fafb362fbafc204ad2e28760ca831c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
