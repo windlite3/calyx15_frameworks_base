@@ -22,6 +22,29 @@
       },
       "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71a49141_60da10b6",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerifier.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-18T17:03:29Z",
+      "side": 1,
+      "message": "This will be a comparison against `null`, and evaluate to `true` if we do not have blocked reasons for the UID. (In other words, the verification does not proceed, and the UID is treated as blocked.) We only have blocked reasons if they\u0027ve been reported to us since we started running.\n\nFrom what @olivercscott@gmail.com has explained to me, one of the times this info is reported is when an app is installed or updated, which is typically when `verifyHost` is called and before we reach this point. But if this needs to be retried later or under other circumstances, then from what I understand, it is possible this will return `null` and fail closed even if the app is not blocked, in case the app was updated/installed far enough in the past that it\u0027s not in our map, and there haven\u0027t been other changes to blocked reasons reported, e.g. app going to/from background and foreground, or app\u0027s actual firewall toggles being changed.",
+      "range": {
+        "startLine": 101,
+        "startChar": 58,
+        "endLine": 101,
+        "endChar": 63
+      },
+      "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
