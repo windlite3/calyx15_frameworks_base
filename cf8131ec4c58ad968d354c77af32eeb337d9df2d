@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5597b56_1deac000",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerifier.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-18T16:09:27Z",
+      "side": 1,
+      "message": "Bitwise operations can be hard to understand. Would you mind separating this out into a variable to make it more clear what is happening / what is being checked?\n\nFor example:\n```suggestion\n        val blockedInForeground \u003d DomainVerificationUtils.getUidBlockedReasons(packageUid)\n            ?.and(BLOCKED_REASON_APP_BACKGROUND.inv()) !\u003d 0\n        if (blockedInForeground) {\n```\n\nAlso, I think with Kotlin, when an expression spans multiple lines, the convention I\u0027ve seen in AOSP tends to be indenting with 4 additional spaces rather than 8.",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 101,
+        "endChar": 66
+      },
+      "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
