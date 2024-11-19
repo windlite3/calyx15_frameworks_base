@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a3ed643_91335c7b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-11-19T22:32:07Z",
+      "side": 1,
+      "message": "Alternatively we just remove the TAG_APP_POLICY branch completely",
+      "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
