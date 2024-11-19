@@ -124,6 +124,24 @@
       "parentUuid": "1f9ad890_d550d69c",
       "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f087fe0_f2574146",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-19T19:06:46Z",
+      "side": 1,
+      "message": "Since LineageOS supports migrations from a variety of builds, I suppose this would be the proper fix. That said, since it wasn\u0027t being called at all until now (except in one previous version if I understood correctly), in which case I\u0027d be tempted to suggest not retaining the code there either",
+      "parentUuid": "f95b4e0d_e972d15b",
+      "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
