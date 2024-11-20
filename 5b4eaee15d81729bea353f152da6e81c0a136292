@@ -16,6 +16,24 @@
       "message": "Alternatively we just remove the TAG_APP_POLICY branch completely",
       "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c722a86_54c523c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-20T02:54:52Z",
+      "side": 1,
+      "message": "In what sense? Like remove the AOPS handling entirely too (the loading from the persisted XML on boot rather than our custom restore)? I\u0027m not certain what it\u0027s purpose is since I didn\u0027t check previously",
+      "parentUuid": "1a3ed643_91335c7b",
+      "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
