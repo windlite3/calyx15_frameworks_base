@@ -14397,10 +14397,10 @@ public class ActivityManagerService extends IActivityManager.Stub
                             ? new ComponentName(app.packageName, app.backupAgentName)
                             : new ComponentName("android", "FullBackupAgent");
 
-            ProcessRecord proc = getProcessRecordLocked(app.processName, app.uid);
+            ProcessRecord proc = getProcessRecordLocked(app.processName + ":BackupAgent", app.uid);
             boolean isProcessStarted = proc != null;
             if (!isProcessStarted) {
-                proc = startProcessLocked(app.processName, app,
+                proc = startProcessLocked(app.processName + ":BackupAgent", app,
                   false, 0,
                   new HostingRecord(HostingRecord.HOSTING_TYPE_BACKUP, hostingName),
                   ZYGOTE_POLICY_FLAG_SYSTEM_PROCESS, false, false);
