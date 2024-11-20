@@ -178,6 +178,24 @@
       "parentUuid": "714f52fa_c619461d",
       "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6097475_d3d117e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-11-20T17:14:47Z",
+      "side": 1,
+      "message": "And to avoid confusion, can have a \"CalyxOS only\" or \"LineageOS only\" in the commit message.",
+      "parentUuid": "47255cc4_3a9e49b1",
+      "revId": "56bd6993b938a60d1e2f0d62e13d9348fe6eb39d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
