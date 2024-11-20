@@ -16,6 +16,24 @@
       "message": "Is this blocked based on other changes going in? It can technically go in independently but it wouldn\u0027t be useful without the \"dependent\" changes",
       "revId": "d26d78c82a1bc86fb902540095a6bb52b813a20a",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4e1a12f_5ce60b57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-11-20T21:24:55Z",
+      "side": 1,
+      "message": "Yes, absolutely. Let\u0027s not merge something like this without deciding how we want to approach this. Especially given it\u0027s not just one change, but a chain of changes which will need a migration, that\u0027s still not fully sorted out regardless. There has been previous discussion, at https://gitlab.com/CalyxOS/calyxos/-/work_items/2504\n\nThere are also the unresolved comments by you in the code which need to be sorted.\n\n\nSo even if we said \"Let\u0027s do user play store\", this entire series of changes are not ready to be merged, and do not cover all scenarios.\n\nGiven the amount of work involved, and that this proof-of-concept does work, we need to settle on a particular path before moving forward.",
+      "parentUuid": "5d3c69d3_95d00518",
+      "revId": "d26d78c82a1bc86fb902540095a6bb52b813a20a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
