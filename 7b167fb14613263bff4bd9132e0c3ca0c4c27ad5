@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e49c46a3_f4f8f366",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-20T02:42:54Z",
+      "side": 1,
+      "message": "https://review.calyxos.org/c/CalyxOS/platform_external_microg_GmsCore/+/26691\nWith the approach above, this patch should instead remove the declaration from the frameworks AndroidManifest.xml entirely",
+      "revId": "7b167fb14613263bff4bd9132e0c3ca0c4c27ad5",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
