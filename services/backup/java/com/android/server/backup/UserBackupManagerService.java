@@ -16,12 +16,14 @@
 
 package com.android.server.backup;
 
+import static android.app.ActivityManagerInternal.enableBackupAgentInSeparateProcess;
 import static android.content.pm.ApplicationInfo.PRIVATE_FLAG_BACKUP_IN_FOREGROUND;
 
 import static com.android.server.backup.BackupManagerService.DEBUG;
 import static com.android.server.backup.BackupManagerService.DEBUG_SCHEDULING;
 import static com.android.server.backup.BackupManagerService.MORE_DEBUG;
 import static com.android.server.backup.BackupManagerService.TAG;
+import static com.android.server.backup.Flags.enableBackupAgentInSeparateProcess;
 import static com.android.server.backup.internal.BackupHandler.MSG_BACKUP_OPERATION_TIMEOUT;
 import static com.android.server.backup.internal.BackupHandler.MSG_FULL_CONFIRMATION_TIMEOUT;
 import static com.android.server.backup.internal.BackupHandler.MSG_OP_COMPLETE;
@@ -2078,18 +2080,20 @@ public class UserBackupManagerService {
             // The agent was running with a stub Application object, so shut it down.
             // !!! We hardcode the confirmation UI's package name here rather than use a
             //     manifest flag!  TODO something less direct.
+            final String processName = enableBackupAgentInSeparateProcess()
+                    ? app.processName + ":BackupAgent" : app.processName;
             if (!UserHandle.isCore(app.uid)
                     && !app.packageName.equals("com.android.backupconfirm")) {
                 if (MORE_DEBUG) {
                     Slog.d(TAG, addUserIdToLogMessage(mUserId, "Killing agent host process"));
                 }
-                mActivityManager.killApplicationProcess(app.processName, app.uid);
+                mActivityManager.killApplicationProcess(processName, app.uid);
             } else {
                 if (MORE_DEBUG) {
                     Slog.d(
                             TAG,
                             addUserIdToLogMessage(
-                                    mUserId, "Not killing after operation: " + app.processName));
+                                    mUserId, "Not killing after operation: " + processName));
                 }
             }
         } catch (RemoteException e) {
