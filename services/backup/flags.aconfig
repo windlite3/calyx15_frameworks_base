@@ -60,3 +60,12 @@ flag {
     bug: "331749778"
     is_fixed_read_only: true
 }
+
+flag {
+    name: "enable_backup_agent_in_separate_process"
+    namespace: "onboarding"
+    description: "Start a backup agent in its own process rather than the main one. Prevents the "
+            "main app process from being killed after a backup completes."
+    bug: "calyxos#2816"
+    is_fixed_read_only: false
+}

@@ -168,6 +168,7 @@ import static com.android.server.am.ActivityManagerDebugConfig.TAG_AM;
 import static com.android.server.am.ActivityManagerDebugConfig.TAG_WITH_CLASS_NAME;
 import static com.android.server.am.MemoryStatUtil.hasMemcg;
 import static com.android.server.am.ProcessList.ProcStartHandler;
+import static com.android.server.backup.Flags.enableBackupAgentInSeparateProcess;
 import static com.android.server.flags.Flags.disableSystemCompaction;
 import static com.android.server.net.NetworkPolicyManagerInternal.updateBlockedReasonsWithProcState;
 import static com.android.server.pm.PackageManagerService.PLATFORM_PACKAGE_NAME;
@@ -14397,10 +14398,12 @@ public class ActivityManagerService extends IActivityManager.Stub
                             ? new ComponentName(app.packageName, app.backupAgentName)
                             : new ComponentName("android", "FullBackupAgent");
 
-            ProcessRecord proc = getProcessRecordLocked(app.processName, app.uid);
+            final String processName = enableBackupAgentInSeparateProcess()
+                    ? app.processName + ":BackupAgent" : app.processName;
+            ProcessRecord proc = getProcessRecordLocked(processName, app.uid);
             boolean isProcessStarted = proc != null;
             if (!isProcessStarted) {
-                proc = startProcessLocked(app.processName, app,
+                proc = startProcessLocked(processName, app,
                   false, 0,
                   new HostingRecord(HostingRecord.HOSTING_TYPE_BACKUP, hostingName),
                   ZYGOTE_POLICY_FLAG_SYSTEM_PROCESS, false, false);
