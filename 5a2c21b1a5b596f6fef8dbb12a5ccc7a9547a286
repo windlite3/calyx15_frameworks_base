@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db540439_a77835e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-20T20:36:23Z",
+      "side": 1,
+      "message": "Since no code has changed since last time Builds and Works labels were +1 (PS4), adding them back",
+      "revId": "5a2c21b1a5b596f6fef8dbb12a5ccc7a9547a286",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
