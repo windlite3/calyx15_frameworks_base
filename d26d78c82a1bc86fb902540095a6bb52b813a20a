@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d3c69d3_95d00518",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-20T02:57:38Z",
+      "side": 1,
+      "message": "Is this blocked based on other changes going in? It can technically go in independently but it wouldn\u0027t be useful without the \"dependent\" changes",
+      "revId": "d26d78c82a1bc86fb902540095a6bb52b813a20a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
