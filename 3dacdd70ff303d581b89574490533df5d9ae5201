@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3389127e_9c1d7a0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000003
+      },
+      "writtenOn": "2024-11-21T12:31:09Z",
+      "side": 1,
+      "message": "So the idea is to give the process it starts and kills a special name to not interfere with the real app?\n\nI guess since they somehow use a stub Application object and not the real one, this should be save? So the apps don\u0027t run into weird multi-process issues (like this one: https://gitlab.com/fdroid/fdroidclient/-/issues/2903)?",
+      "revId": "3dacdd70ff303d581b89574490533df5d9ae5201",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
