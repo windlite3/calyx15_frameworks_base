@@ -16,6 +16,24 @@
       "message": "Looks like there may be a few more things to handle in 15",
       "revId": "555676b91569ad404bdac784a723197ca7602c8b",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4057882e_1b496317",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-23T00:26:56Z",
+      "side": 1,
+      "message": "Specifically, it works for the purpose of play integrity, but there are occasional random crash dialogs (unrelated to play integrity) shown which are annoying and should be handled some way",
+      "parentUuid": "06931a4c_bfba68dd",
+      "revId": "555676b91569ad404bdac784a723197ca7602c8b",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
