@@ -16,6 +16,24 @@
       "message": "Not easy to reproduce but no reason it shouldn\u0027t work",
       "revId": "86bcdf784cea4f95e8285656e37ba3c10169f5eb",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3153f204_6e6d3a64",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-11-26T12:20:35Z",
+      "side": 1,
+      "message": "Without reproducing it though we don\u0027t know if this fixes the actual issue.\n\nThere\u0027s a crash reported, which has this null check in the stack trace, which this commit works around. It doesn\u0027t fix the underlying cause of the issue however - why is this null? And thus, without reproducing, it may still crash.",
+      "parentUuid": "757b5cf7_2d67502b",
+      "revId": "86bcdf784cea4f95e8285656e37ba3c10169f5eb",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
