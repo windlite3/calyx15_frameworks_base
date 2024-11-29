@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a7ddf6f_d2d02fd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-11-29T20:40:41Z",
+      "side": 1,
+      "message": "How does this work with https://review.calyxos.org/q/topic:%22user-switcher%22 - and is it still needed?",
+      "revId": "de633960fcabfb0a8e93a842604849613523128a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
