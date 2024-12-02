@@ -34,6 +34,24 @@
       "parentUuid": "1a3ed643_91335c7b",
       "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96cc4907_0eb725c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-02T22:19:15Z",
+      "side": 1,
+      "message": "It\u0027s apparently some very old code that shouldn\u0027t apply to any users who follow upgrade paths that we support.\n\nHowever, if we want to avoid diverging from LineageOS too much in this and other places, it may be better to keep this change as-is.",
+      "parentUuid": "1c722a86_54c523c4",
+      "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
