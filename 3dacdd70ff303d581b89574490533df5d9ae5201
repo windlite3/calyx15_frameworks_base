@@ -34,6 +34,24 @@
       "parentUuid": "3389127e_9c1d7a0f",
       "revId": "3dacdd70ff303d581b89574490533df5d9ae5201",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2d907b7_0621af0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-02T15:41:38Z",
+      "side": 1,
+      "message": "I can see the F-Droid issue, was just a stray parenthesis: https://gitlab.com/CalyxOS/calyxos/-/issues/2813",
+      "parentUuid": "874ab3b9_0793ea60",
+      "revId": "3dacdd70ff303d581b89574490533df5d9ae5201",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
