@@ -16,6 +16,24 @@
       "message": "How does this work with https://review.calyxos.org/q/topic:%22user-switcher%22 - and is it still needed?",
       "revId": "de633960fcabfb0a8e93a842604849613523128a",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7953295d_01202d6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-02T23:01:49Z",
+      "side": 1,
+      "message": "This patch mainly deals with allowing to switch to secondary users without unlocking the primary user after boot. Currently the user switcher would show that there are multiple users but grey out the ability to switch to them due to being disallowed by default. The user switcher topic deals with whether to show the user switcher at all based on the user\u0027s preference.",
+      "parentUuid": "4a7ddf6f_d2d02fd4",
+      "revId": "de633960fcabfb0a8e93a842604849613523128a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
