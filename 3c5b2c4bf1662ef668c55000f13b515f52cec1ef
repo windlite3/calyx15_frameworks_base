@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c2fafb5_2f507a2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-02T22:19:07Z",
+      "side": 1,
+      "message": "The merge also needs to be rebased on top of latest android14 branch",
+      "revId": "3c5b2c4bf1662ef668c55000f13b515f52cec1ef",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7945ef7_85b318ec",
+        "filename": "packages/SystemUI/tests/src/com/android/systemui/clipboardoverlay/ClipboardListenerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-02T22:19:07Z",
+      "side": 1,
+      "message": "Duplicate test. Just need to checkout our file here, upstream commit is already present",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 238,
+        "endChar": 5
+      },
+      "revId": "3c5b2c4bf1662ef668c55000f13b515f52cec1ef",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
