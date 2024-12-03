@@ -16,6 +16,24 @@
       "message": "We don\u0027t want this file, not sure what to do here",
       "revId": "095a534ccd28e9dd5fce0b85ec5073629ad06157",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd12edde_4d51cac5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 41
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-03T16:10:19Z",
+      "side": 1,
+      "message": "I\u0027m not sure either.\n\nWe have https://hosted.weblate.org/projects/calyxos/platform_frameworks_base/#information which is this file and no longer needed.\n\nBut we also have https://hosted.weblate.org/projects/calyxos/platform_frameworks_base_systemui/#information based on the same git project.",
+      "parentUuid": "045f47bb_2ef072ad",
+      "revId": "095a534ccd28e9dd5fce0b85ec5073629ad06157",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
