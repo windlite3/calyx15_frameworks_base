@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "045f47bb_2ef072ad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 41
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-03T16:07:47Z",
+      "side": 1,
+      "message": "We don\u0027t want this file, not sure what to do here",
+      "revId": "095a534ccd28e9dd5fce0b85ec5073629ad06157",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
