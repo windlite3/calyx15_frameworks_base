@@ -34,6 +34,24 @@
       "parentUuid": "4a7ddf6f_d2d02fd4",
       "revId": "de633960fcabfb0a8e93a842604849613523128a",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a30c1156_60db006e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-05T19:33:23Z",
+      "side": 1,
+      "message": "Gotcha, thanks for the commit message update!",
+      "parentUuid": "7953295d_01202d6d",
+      "revId": "de633960fcabfb0a8e93a842604849613523128a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
