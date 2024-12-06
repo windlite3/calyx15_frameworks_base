@@ -1691,6 +1691,17 @@ public class Vpn {
         }
     }
 
+    private boolean canHaveProfile(int userId) {
+        final long token = Binder.clearCallingIdentity();
+        try {
+            final Context userContext = mContext.createContextAsUser(UserHandle.of(userId), 0);
+            return userContext.getSystemService(UserManager.class).getUserInfo(
+                    userId).canHaveProfile();
+        } finally {
+            Binder.restoreCallingIdentity(token);
+        }
+    }
+
     private void logUnderlyNetworkChanges(List<Network> networks) {
         mEventChanges.log("[UnderlyingNW] Switch to "
                 + ((networks != null) ? TextUtils.join(", ", networks) : "null"));
@@ -1895,16 +1906,19 @@ public class Vpn {
         addUserToRanges(ranges, userId, allowedApplications, disallowedApplications);
 
         // If the user can have restricted profiles, assign all its restricted profiles too
-        if (canHaveRestrictedProfile(userId) || isGlobalVpn()) {
+        if (canHaveRestrictedProfile(userId) || canHaveProfile(userId) || isGlobalVpn()) {
             final long token = Binder.clearCallingIdentity();
             List<UserInfo> users;
+            List<UserInfo> profiles;
             try {
                 users = mUserManager.getAliveUsers();
+                profiles = mUserManager.getProfiles(userId);
             } finally {
                 Binder.restoreCallingIdentity(token);
             }
             for (UserInfo user : users) {
                 if ((user.isRestricted() && (user.restrictedProfileParentId == userId))
+                        || (user.isPrivateProfile() && profiles.contains(user))
                         || isGlobalVpn()) {
                     addUserToRanges(ranges, user.id, allowedApplications, disallowedApplications);
                 }
@@ -1986,8 +2000,10 @@ public class Vpn {
     public void onUserAdded(int userId) {
         // If the user is restricted tie them to the parent user's VPN
         UserInfo user = mUserManager.getUserInfo(userId);
-        if ((user.isRestricted() && user.restrictedProfileParentId == mUserId) ||
-                isGlobalVpn()) {
+        List<UserInfo> profiles = mUserManager.getProfiles(mUserId);
+        if ((user.isRestricted() && user.restrictedProfileParentId == mUserId)
+                || (user.isPrivateProfile() && profiles.contains(user))
+                || isGlobalVpn()) {
             synchronized(Vpn.this) {
                 final Set<Range<Integer>> existingRanges = mNetworkCapabilities.getUids();
                 if (existingRanges != null) {
@@ -2016,8 +2032,10 @@ public class Vpn {
     public void onUserRemoved(int userId) {
         // clean up if restricted
         UserInfo user = mUserManager.getUserInfo(userId);
-        if ((user.isRestricted() && user.restrictedProfileParentId == mUserId) ||
-                isGlobalVpn()) {
+        List<UserInfo> profiles = mUserManager.getProfiles(mUserId);
+        if ((user.isRestricted() && user.restrictedProfileParentId == mUserId)
+                || (user.isPrivateProfile() && profiles.contains(user))
+                || isGlobalVpn()) {
             synchronized(Vpn.this) {
                 final Set<Range<Integer>> existingRanges = mNetworkCapabilities.getUids();
                 if (existingRanges != null) {
