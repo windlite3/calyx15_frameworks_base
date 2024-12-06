@@ -94,6 +94,30 @@
       },
       "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c165f9e_15b981a0",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-06T20:11:57Z",
+      "side": 1,
+      "message": "This was answered in a previous comment https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/32155/comments/005c0b38_b7b28fc0",
+      "parentUuid": "5b0c3db8_06aa3a58",
+      "range": {
+        "startLine": 648,
+        "startChar": 24,
+        "endLine": 648,
+        "endChar": 98
+      },
+      "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
