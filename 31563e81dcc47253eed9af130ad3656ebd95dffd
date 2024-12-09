@@ -118,6 +118,30 @@
       },
       "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27c356d5_069bdf75",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-09T21:53:41Z",
+      "side": 1,
+      "message": "The selinux stuff looks pretty scary: https://cs.android.com/android/platform/superproject/main/+/main:packages/modules/Connectivity/framework/src/android/net/ConnectivityManager.java;l\u003d6705;drc\u003d4ba139804a0a420c376d8fffbcb7e9f2fa3f65a8?q\u003dConnectivityManager.isu\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain\n\nI would prefer not even trying to mess with any of that.\n\nHowever, we may not need to call isUidNetworkingBlocked at all, from either class; if we are lucky, onBlockedStatusChanged might be everything we need. This depends on a couple of things:\n1. We need to break up updateFirewall so that all it does is register for callbacks (everything above isRestricted).\n2. We need to know that registerDefaultNetworkCallbackForUid calls onBlockedStatusChanged right away so that we get updated about blocked apps *even if nothing has changed*. Oliver suspects this should be the case, but it will need to be tested.\n3. We need onBlockedStatusChanged to do everything from isRestricted down, depending on its `blocked` value.\n\nThis way - if this worked out - we would never need to synchronously check whether a UID is blocked on networks or not. We would just be given the value by the callback.",
+      "parentUuid": "0c165f9e_15b981a0",
+      "range": {
+        "startLine": 648,
+        "startChar": 24,
+        "endLine": 648,
+        "endChar": 98
+      },
+      "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }

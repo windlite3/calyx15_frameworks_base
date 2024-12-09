@@ -34,6 +34,24 @@
       "parentUuid": "005c0b38_b7b28fc0",
       "revId": "796ba78a3ee61eb9110bf881d04b5d7a9d3b5fed",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a2b4506_df9e4583",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-09T21:53:41Z",
+      "side": 1,
+      "message": "After talking about this with Oliver, I see the problem: UID policies reflect what we *want*, and blocked status reflects *reality*. We were using the onUidPoliciesChanged callback before, and then using isUidNetworkingBlocked from the network policy manager. The policy manager can be considered \"aspirational\" in a way, but ConnectivityManager knows what is actually happening in the moment.",
+      "parentUuid": "36cc4e53_f5b93f89",
+      "revId": "796ba78a3ee61eb9110bf881d04b5d7a9d3b5fed",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
