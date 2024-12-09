@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34f0ff53_42d35d44",
+        "filename": "core/java/android/net/NetworkPolicyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1143,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-09T21:56:12Z",
+      "side": 1,
+      "message": "line too long",
+      "revId": "27f3033a48b4f5af2cfa4493d28bfb1e4874c5f2",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
