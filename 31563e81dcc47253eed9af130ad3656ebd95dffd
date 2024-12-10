@@ -166,6 +166,30 @@
       },
       "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f34b5d88_e85959fa",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-10T22:06:40Z",
+      "side": 1,
+      "message": "\u003e This was answered in a previous comment\n\nNo. The comment explains what this patch does. It doesn\u0027t explain why it\u0027s needed to be done in the first place, which is still not clear to me.\n\nDoes this make the firewall indicator more reliable? Does this fix a bug reported by a user or noticed by someone on the team? After this change, what difference do I expect to see on device?\n\nOr does it just improve the code to account for AOSP changes or just better code in general? \n\nWhichever of those, or whatever the other reason is, should be in the commit message.",
+      "parentUuid": "e7cf3aa1_bc94dfc5",
+      "range": {
+        "startLine": 648,
+        "startChar": 24,
+        "endLine": 648,
+        "endChar": 98
+      },
+      "revId": "31563e81dcc47253eed9af130ad3656ebd95dffd",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
