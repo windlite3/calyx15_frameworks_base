@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6d4df9ae_17398984",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-10T22:04:30Z",
+      "side": 1,
+      "message": "Does this mean the personal VPN also applies to the private space?\n\nThat should be mentioned here, in the commit message.",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fdcb21cd_d839c4b8",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -14,6 +31,24 @@
       "writtenOn": "2024-12-06T15:45:03Z",
       "side": 1,
       "message": "Need to figure out what would happen if a user starts a VPN in the private space with this change. I believe it would override the one from main user which seems fine to me",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed22b17a_f07bcf7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-10T22:04:30Z",
+      "side": 1,
+      "message": "But that\u0027s different than our Global VPN / Work profile VPN behavior, which may get confusing.\n\nWe should try to keep it the same as much as possible.",
+      "parentUuid": "fdcb21cd_d839c4b8",
       "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
