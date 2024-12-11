@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dd948e2_b95a7d85",
+        "filename": "services/backup/flags.aconfig",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-11T16:00:14Z",
+      "side": 1,
+      "message": "Thus, for this, it\u0027d be\n\n`aflags enable com.android.server.backup.enable_backup_agent_in_separate_process`",
+      "revId": "e9bf5ad362366aa1aaf322e8f85cf7a7ee1d963a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
