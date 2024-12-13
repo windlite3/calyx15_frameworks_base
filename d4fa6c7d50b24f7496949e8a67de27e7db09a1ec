@@ -16,6 +16,24 @@
       "message": "On current staging/android15 sources I picked this, made a build, installed Youtube/Google maps/Google app and they didn\u0027t complain about missing Play Services",
       "revId": "d4fa6c7d50b24f7496949e8a67de27e7db09a1ec",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ed03ccd_fd1c6e29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-13T14:45:57Z",
+      "side": 1,
+      "message": "Further tests:\n\n* [x] adb install $OUT/product/priv-app/GmsCore/GmsCore.apk -\u003e works\n* [x] adb install NewerOurMicroG.apk -\u003e works\n* [ ] adb install PlayServices.apk -\u003e fails due to signature mismatch\n* [ ] adb install UpstreamMicroG.apk -\u003e fails due to version code\n\nFirst one works as expected, the others fail as expected.",
+      "parentUuid": "faa20273_707ba168",
+      "revId": "d4fa6c7d50b24f7496949e8a67de27e7db09a1ec",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
