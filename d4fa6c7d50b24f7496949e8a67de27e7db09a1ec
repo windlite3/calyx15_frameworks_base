@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "faa20273_707ba168",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-13T10:33:39Z",
+      "side": 1,
+      "message": "On current staging/android15 sources I picked this, made a build, installed Youtube/Google maps/Google app and they didn\u0027t complain about missing Play Services",
+      "revId": "d4fa6c7d50b24f7496949e8a67de27e7db09a1ec",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
