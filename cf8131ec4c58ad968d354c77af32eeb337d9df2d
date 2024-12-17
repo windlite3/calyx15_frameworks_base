@@ -93,6 +93,30 @@
       },
       "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7411e1e4_b78cac4a",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerifier.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-17T13:07:47Z",
+      "side": 1,
+      "message": "Yes, failing closed is better than open. However, the condition itself is written in a way that masks this behavior and makes it look unintentional, to me. Maybe it\u0027s just me and this is common in Kotlin, but otherwise, comparing null to 0 isn\u0027t something I usually imagine happening. Can it be written more clearly somehow, or at least the comment updated?\n\nFor the second part: would it be feasible to use the same strategy you\u0027ve been working to employ for the firewall icon in PhoneStatusBarPolicy.java - so, registering with Connectivity for a blocked status changed callback for the specific UID, and reacting when we get it (which should be nearly immediate from your testing) / perhaps with a timeout? We can filter out blocked reasons from that, too, right (it\u0027s an int), or is it different?\n\nOtherwise, or even regardless, I think this change is enough of an improvement as-is toward automatic domain verification.",
+      "parentUuid": "c635683d_0c992380",
+      "range": {
+        "startLine": 101,
+        "startChar": 58,
+        "endLine": 101,
+        "endChar": 63
+      },
+      "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
