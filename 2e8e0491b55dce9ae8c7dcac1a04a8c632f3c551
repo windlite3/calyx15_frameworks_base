@@ -16,6 +16,41 @@
       "message": "Which microG and translate version was this with?",
       "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1721f84c_4b092c76",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-17T03:11:29Z",
+      "side": 1,
+      "message": "0.3.2.240913-21. Whatever we have in the tree currently",
+      "parentUuid": "297c6a65_bf271aa5",
+      "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3765149_d0191061",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-17T03:11:29Z",
+      "side": 1,
+      "message": "Seems to only be working when signed in to the app with a Google account. Otherwise shows the same can\u0027t translate message for which this workaround (ensuring translate cannot see gms present nor use a Google account) was originally submitted",
+      "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
