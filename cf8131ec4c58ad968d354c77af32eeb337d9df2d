@@ -45,6 +45,54 @@
       },
       "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e463c8ee_024ab84e",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerifier.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-17T02:31:31Z",
+      "side": 1,
+      "message": "Added a comment instead and addressed indentation",
+      "parentUuid": "b5597b56_1deac000",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 101,
+        "endChar": 66
+      },
+      "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c635683d_0c992380",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerifier.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-17T02:31:31Z",
+      "side": 1,
+      "message": "Regarding the first part, I think we\u0027re on the same page that it\u0027d be prudent to fail closed in that scenario?\nRegarding the second part, is there something you\u0027d like to see done? If so, what would you suggest?",
+      "parentUuid": "71a49141_60da10b6",
+      "range": {
+        "startLine": 101,
+        "startChar": 58,
+        "endLine": 101,
+        "endChar": 63
+      },
+      "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
