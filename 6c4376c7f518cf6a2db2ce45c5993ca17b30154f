@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5982d13_2a9cb8f1",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 726,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-17T12:46:05Z",
+      "side": 1,
+      "message": "I wonder if the posting to mHandler is really needed. (I know it preserves existing pre-patch behavior.)\n\nNot blocker",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22bcfa7e_b92c1903",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-17T12:46:05Z",
+      "side": 1,
+      "message": "Is this registration called needed here? If so, I wonder why. (I realize that having this here is no different from the pre-patch behavior in updateFirewall, though.)\n\nLooks like it should be \"safe\", just an extra check of last resumed UID and reregistration if it differs, but I don\u0027t know why it would be needed.\n\nNot blocker",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cb9c959_5ad6541e",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-17T12:46:05Z",
+      "side": 1,
+      "message": "This and some nearby lines look too long from mobile Gerrit, correct me if I am wrong",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
