@@ -51,6 +51,24 @@
       "parentUuid": "fdcb21cd_d839c4b8",
       "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dea0303b_9b81af09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-17T13:42:57Z",
+      "side": 1,
+      "message": "This would be a cool option, but it\u0027s also potentially unwanted, and the side effects are currently unknown.\n\nThe outside VPN might be stronger / otherwise different from the VPN in the Private Space. What happens, for example, if you have Rethink in the Private Space and Calyx VPN outside of it? Rethink will help with DNS, but nothing will go over Calyx VPN. This would be confusing.\n\nMore confusing still, what if the Private Space VPN is set as always-on, but it\u0027s killed so it\u0027s not running? Does Calyx VPN get used, or does nothing get used? What if the Private Space VPN is a lockdown VPN? Is everything blocked, or does Calyx VPN get used?\n\nThere may also be conditions in which the user, for reasons of their own, actually doesn\u0027t want a VPN applied in the Private Space, but does outside of it.\n\nWe should probably have some UX discussions before proceeding with this.",
+      "parentUuid": "ed22b17a_f07bcf7c",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
