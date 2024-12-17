@@ -16,6 +16,24 @@
       "message": "This is ready but can\u0027t go in until the dependencies are ready too.",
       "revId": "4ddb743b5145dd328e3cd4869605078c0b740dd2",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9311eae6_376c7c9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-17T19:43:51Z",
+      "side": 1,
+      "message": "Is this still applicable? Otherwise, is there any other technical blockage or should that be updated?",
+      "parentUuid": "46d49b95_1eccb121",
+      "revId": "4ddb743b5145dd328e3cd4869605078c0b740dd2",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
