@@ -1566,6 +1566,17 @@ public class ComputerEngine implements Computer {
                         state.getFirstInstallTimeMillis(), ps.getLastUpdateTime(),
                         installedPermissions, grantedPermissions, state, userId, ps),
                         grantedPermissions);
+            } else {
+                packageInfo = PackageInfoUtils.generate(p, gids, flags,
+                        state.getFirstInstallTimeMillis(), ps.getLastUpdateTime(),
+                        installedPermissions, grantedPermissions, state, userId, ps);
+            }
+
+            if (packageInfo == null) {
+                return null;
+            }
+
+            if (isMicroG) {
                 try {
                     packageInfo.signingInfo = new SigningInfo(
                             new SigningDetails(
@@ -1578,14 +1589,6 @@ public class ComputerEngine implements Computer {
                 } catch (CertificateException e) {
                     Slog.e(TAG, "Caught an exception when creating signing keys: ", e);
                 }
-            } else {
-                packageInfo = PackageInfoUtils.generate(p, gids, flags,
-                        state.getFirstInstallTimeMillis(), ps.getLastUpdateTime(),
-                        installedPermissions, grantedPermissions, state, userId, ps);
-            }
-
-            if (packageInfo == null) {
-                return null;
             }
 
             packageInfo.packageName = packageInfo.applicationInfo.packageName =
