@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fddaa92_dd10781f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-19T00:36:55Z",
+      "side": 1,
+      "message": "```\njava.lang.NullPointerException: Attempt to read from field \u0027android.content.pm.Signature[] android.content.pm.PackageInfo.signatures\u0027 on a null object reference \n```",
+      "revId": "88cdf145a08abbde68e8961b732bf5a750b316e6",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
