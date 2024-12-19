@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0dd32876_f7ff5291",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-19T00:49:44Z",
+      "side": 1,
+      "message": "Other option would be to sync to LineageOS change, but keep it the same functionally.",
+      "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
