@@ -34,6 +34,23 @@
       "parentUuid": "0dd32876_f7ff5291",
       "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd131bf6_5688c547",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-19T18:51:49Z",
+      "side": 1,
+      "message": "Because the error was caused by interacting with a null reference of a PackageInfo, and now this code has been reorganized such that it is guaranteed to only occur when when packageInfo is not null, this looks fine to me.",
+      "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
