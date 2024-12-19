@@ -88,6 +88,24 @@
       "parentUuid": "f543513c_04b890a5",
       "revId": "3dacdd70ff303d581b89574490533df5d9ae5201",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1faffe31_69f73f45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-19T22:33:22Z",
+      "side": 1,
+      "message": "AOSP will be implementing long-term changes to address this: https://issuetracker.google.com/issues/381899617",
+      "parentUuid": "16f22521_2c46ef13",
+      "revId": "3dacdd70ff303d581b89574490533df5d9ae5201",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
