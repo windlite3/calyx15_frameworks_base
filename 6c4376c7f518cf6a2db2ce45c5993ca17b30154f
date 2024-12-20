@@ -18,6 +18,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "11c45ff3_60b42730",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 726,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-20T17:36:57Z",
+      "side": 1,
+      "message": "Unsure if it is but was indeed intending to keep pre-existing behaviour",
+      "parentUuid": "f5982d13_2a9cb8f1",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "22bcfa7e_b92c1903",
@@ -35,6 +53,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebbe4533_1be01fa3",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-20T17:36:57Z",
+      "side": 1,
+      "message": "I agree that this is vestigial and kept only to match pre-existing behaviour but does seems unnecessary in this circumstance",
+      "parentUuid": "22bcfa7e_b92c1903",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8cb9c959_5ad6541e",
@@ -48,6 +84,24 @@
       "writtenOn": "2024-12-17T12:46:05Z",
       "side": 1,
       "message": "This and some nearby lines look too long from mobile Gerrit, correct me if I am wrong",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "734d0ff7_b939acad",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-20T17:36:57Z",
+      "side": 1,
+      "message": "They are, it was a \"quick and dirty\" fix",
+      "parentUuid": "8cb9c959_5ad6541e",
       "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
