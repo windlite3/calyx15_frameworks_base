@@ -105,6 +105,24 @@
       "parentUuid": "56aebbc2_059b9c78",
       "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d3ca331_1b641247",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-23T19:00:22Z",
+      "side": 1,
+      "message": "If we don\u0027t merge this, translation works for everyone, extra features may not.\n\nIf we merge this, translation breaks for signed out users, but gives extra features for signed in users.\n\nMerging is definitely worse, so we wont merge it.\n\n\nNext steps:\nTest with latest upstream microG, and revive existing issue / file a new issue upstream with info.",
+      "parentUuid": "bdaa76ae_d6bb159a",
+      "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
