@@ -87,6 +87,24 @@
       "parentUuid": "ffa3783b_e6f114b3",
       "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdaa76ae_d6bb159a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-23T16:42:15Z",
+      "side": 1,
+      "message": "Thanks, that makes it clearer. Personally I do not want to be signed in to a Google account, so it would be a shame for Translate to be broken without it, but that is just my opinion and there are alternative apps + the website (obviously only useful when online). So, it sounds like this is pending a decision then?",
+      "parentUuid": "56aebbc2_059b9c78",
+      "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
