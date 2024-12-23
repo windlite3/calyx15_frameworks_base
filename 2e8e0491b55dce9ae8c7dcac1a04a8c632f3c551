@@ -69,6 +69,24 @@
       "parentUuid": "d3765149_d0191061",
       "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56aebbc2_059b9c78",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-23T16:39:47Z",
+      "side": 1,
+      "message": "This patch was a net gain previously since whether an account was present or not Translate was broken. Now Translate works with microG when signed in and otherwise has the same breakage as before without an account. With this patch present Translate can never check if an account is present forcing the \"signed out\" flow for everyone even if they are signed in and wanting the extra features offered by being signed in. We have other cases of apps requiring a signed in Google account to function by default with the current version of microG",
+      "parentUuid": "ffa3783b_e6f114b3",
+      "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
