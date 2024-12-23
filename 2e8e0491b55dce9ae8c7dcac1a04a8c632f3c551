@@ -51,6 +51,24 @@
       "message": "Seems to only be working when signed in to the app with a Google account. Otherwise shows the same can\u0027t translate message for which this workaround (ensuring translate cannot see gms present nor use a Google account) was originally submitted",
       "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffa3783b_e6f114b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-23T15:53:59Z",
+      "side": 1,
+      "message": "It sounds like this is still needed, then, in order to use Google Translate without being signed in to a Google account...? Any other ideas? Should we at least remove hashtag:next-feature-build for now?",
+      "parentUuid": "d3765149_d0191061",
+      "revId": "2e8e0491b55dce9ae8c7dcac1a04a8c632f3c551",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
