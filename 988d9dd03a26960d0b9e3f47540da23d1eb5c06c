@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0954624f_660c3d04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-23T17:35:45Z",
+      "side": 1,
+      "message": "This works with caveats mentioned here: https://gitlab.com/CalyxOS/calyxos/-/issues/2816#note_2272314625\n\nThe background-crashing does not happen if the property is false, as it is by default.",
+      "revId": "988d9dd03a26960d0b9e3f47540da23d1eb5c06c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
