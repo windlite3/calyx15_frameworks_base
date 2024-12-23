@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aad61faf_abaf380a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-23T17:30:48Z",
+      "side": 1,
+      "message": "Tested working in emulator.",
+      "revId": "6c4376c7f518cf6a2db2ce45c5993ca17b30154f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f5982d13_2a9cb8f1",
