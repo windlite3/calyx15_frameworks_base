@@ -34,6 +34,24 @@
       "parentUuid": "46d49b95_1eccb121",
       "revId": "4ddb743b5145dd328e3cd4869605078c0b740dd2",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93231e5f_b1efffd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-24T15:37:30Z",
+      "side": 1,
+      "message": "No, given that it got rebased since then.",
+      "parentUuid": "9311eae6_376c7c9a",
+      "revId": "4ddb743b5145dd328e3cd4869605078c0b740dd2",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
