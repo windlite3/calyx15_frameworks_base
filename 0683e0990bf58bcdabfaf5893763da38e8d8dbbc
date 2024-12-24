@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d21f501d_6e393105",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-24T13:43:24Z",
+      "side": 1,
+      "message": "...because with stock, the fingerprint changes with every release, but for LineageOS/CalyxOS it doesn\u0027t. Right?",
+      "revId": "0683e0990bf58bcdabfaf5893763da38e8d8dbbc",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
