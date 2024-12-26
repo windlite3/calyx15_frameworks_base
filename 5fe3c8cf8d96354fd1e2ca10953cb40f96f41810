@@ -86,6 +86,24 @@
       "parentUuid": "993f478a_d1854fb9",
       "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f14da39d_7bfca767",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-26T19:45:43Z",
+      "side": 1,
+      "message": "0.3.6 self check looks fine here",
+      "parentUuid": "53be9393_7849c780",
+      "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
