@@ -70,6 +70,23 @@
       "parentUuid": "96cc4907_0eb725c9",
       "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e0ef991_7b0104d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-26T12:57:38Z",
+      "side": 1,
+      "message": "We don\u0027t write TAG_APP_POLICY. Even as far back as Android 10 doesn\u0027t write it, probably even earlier. So we don\u0027t need to read it, let alone for restores, which is all we affect here.",
+      "revId": "5b4eaee15d81729bea353f152da6e81c0a136292",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
