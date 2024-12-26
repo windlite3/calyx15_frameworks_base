@@ -51,6 +51,23 @@
       "message": "Because the error was caused by interacting with a null reference of a PackageInfo, and now this code has been reorganized such that it is guaranteed to only occur when when packageInfo is not null, this looks fine to me.",
       "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "993f478a_d1854fb9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2024-12-26T13:06:31Z",
+      "side": 1,
+      "message": "This app (updated Dec 5) works. I think that means this works...?\n\n```\nversion 24.49.06.703287473\ncom.google.android.apps.maps\n```",
+      "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
