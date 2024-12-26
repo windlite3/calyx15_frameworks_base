@@ -68,6 +68,24 @@
       "message": "This app (updated Dec 5) works. I think that means this works...?\n\n```\nversion 24.49.06.703287473\ncom.google.android.apps.maps\n```",
       "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "53be9393_7849c780",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2024-12-26T13:35:04Z",
+      "side": 1,
+      "message": "Yes. The other test is with microG 0.3.6, self check should show signature spoofing as working, because the check has been updated.\n\nFor the crash we were having before, it was random (to us at least), but we have a stacktrace and a null check for that, so that part should be fine.",
+      "parentUuid": "993f478a_d1854fb9",
+      "revId": "5fe3c8cf8d96354fd1e2ca10953cb40f96f41810",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
