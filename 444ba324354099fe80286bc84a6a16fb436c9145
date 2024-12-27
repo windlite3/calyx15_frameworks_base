@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b3092dd_439246b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-27T15:51:30Z",
+      "side": 1,
+      "message": "Doesn\u0027t this have way more implications than just toasts? Changing the core themes will affect all apps",
+      "revId": "444ba324354099fe80286bc84a6a16fb436c9145",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
