@@ -16,6 +16,24 @@
       "message": "Doesn\u0027t this have way more implications than just toasts? Changing the core themes will affect all apps",
       "revId": "444ba324354099fe80286bc84a6a16fb436c9145",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef2f8334_862aef6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-27T16:42:17Z",
+      "side": 1,
+      "message": "This would support dark theme properly for anything related to the system.\nFor toasts, they are passed a themed context. If the theme does not declare a different value for `colorSurface` they will fall back to the default which is `Theme.DeviceDefault.Light.DarkActionBar` (where most items except for the action bar default to light even when dark mode is applied)",
+      "parentUuid": "2b3092dd_439246b7",
+      "revId": "444ba324354099fe80286bc84a6a16fb436c9145",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
