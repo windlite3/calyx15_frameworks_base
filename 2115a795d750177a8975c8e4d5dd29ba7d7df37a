@@ -16,6 +16,24 @@
       "message": "s/profiles/space/",
       "revId": "2115a795d750177a8975c8e4d5dd29ba7d7df37a",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3844d552_09025728",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-30T17:12:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a307e019_e0fad3c1",
+      "revId": "2115a795d750177a8975c8e4d5dd29ba7d7df37a",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
