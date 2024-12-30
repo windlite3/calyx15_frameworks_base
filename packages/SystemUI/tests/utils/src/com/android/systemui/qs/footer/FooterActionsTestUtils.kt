@@ -29,6 +29,7 @@ import com.android.systemui.broadcast.BroadcastDispatcher
 import com.android.systemui.classifier.FalsingManagerFake
 import com.android.systemui.dagger.qualifiers.Application
 import com.android.systemui.globalactions.GlobalActionsDialogLite
+import com.android.systemui.keyguard.data.repository.KeyguardRepository
 import com.android.systemui.plugins.ActivityStarter
 import com.android.systemui.plugins.FalsingManager
 import com.android.systemui.qs.FakeFgsManagerController
@@ -155,6 +156,7 @@ class FooterActionsTestUtils(
         userSwitcherController: UserSwitcherController = mock(),
         userInfoController: UserInfoController = FakeUserInfoController(),
         settings: GlobalSettings = FakeGlobalSettings(),
+        keyguardRepository: KeyguardRepository = mock(),
     ): UserSwitcherRepository {
         return UserSwitcherRepositoryImpl(
             context,
@@ -165,6 +167,7 @@ class FooterActionsTestUtils(
             userInfoController,
             settings,
             userRepository,
+            keyguardRepository
         )
     }
 }
