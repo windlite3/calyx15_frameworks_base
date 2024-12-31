@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37506a94_5e777e29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-31T21:36:19Z",
+      "side": 1,
+      "message": "I wouldn\u0027t necessarily recommend going with this unless it occurs outside of first boot (only instances where I\u0027ve reproduced the crash so far)",
+      "revId": "f14daff0d83517464a8b058d45af75972f82f4e2",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
