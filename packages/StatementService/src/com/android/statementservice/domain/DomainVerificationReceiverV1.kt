@@ -72,14 +72,17 @@ class DomainVerificationReceiverV1 : BaseDomainVerificationReceiver() {
         val deContext = context.createDeviceProtectedStorageContext()
         val editor = deContext?.getSharedPreferences(packageName, Context.MODE_PRIVATE)?.edit()
         editor?.clear()?.apply()
-        WorkManager.getInstance(context)
-            .beginUniqueWork(
-                "$PACKAGE_WORK_PREFIX_V1$packageName",
-                ExistingWorkPolicy.REPLACE,
-                workRequests
-            )
-            .then(CollectV1Worker.buildRequest(verificationId, packageName))
-            .then(GroupUpdateV1Worker.buildRequest(packageName))
-            .enqueue()
+
+        if (WorkManager.isInitialized()) {
+            WorkManager.getInstance(context)
+                .beginUniqueWork(
+                    "$PACKAGE_WORK_PREFIX_V1$packageName",
+                    ExistingWorkPolicy.REPLACE,
+                    workRequests
+                )
+                .then(CollectV1Worker.buildRequest(verificationId, packageName))
+                .then(GroupUpdateV1Worker.buildRequest(packageName))
+                .enqueue()
+        }
     }
 }

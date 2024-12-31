@@ -77,8 +77,11 @@ open class DomainVerificationReceiverV2 : BaseDomainVerificationReceiver() {
         }
 
         val manager = context.getSystemService(DomainVerificationManager::class.java) ?: return
-        val workManager = WorkManager.getInstance(context)
-
+        val workManager = if (WorkManager.isInitialized()) {
+            WorkManager.getInstance(context)
+        } else {
+            return
+        }
         val request = intent.getParcelableExtra<DomainVerificationRequest>(
             DomainVerificationManager.EXTRA_VERIFICATION_REQUEST
         ) ?: return
