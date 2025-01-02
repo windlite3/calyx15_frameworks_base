@@ -8482,6 +8482,8 @@
     <!-- Attribution for Device Policy Manager service. -->
     <attribution android:tag="DevicePolicyManagerService"
         android:label="@string/device_policy_manager_service"/>
+    <!-- Attribution for DeviceIdleController. -->
+    <attribution android:tag="DeviceIdleController" android:label="@string/device_idle_controller"/>
 
     <application android:process="system"
                  android:persistent="true"
