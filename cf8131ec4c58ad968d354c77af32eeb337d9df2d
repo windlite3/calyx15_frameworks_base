@@ -117,6 +117,30 @@
       },
       "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f964b0e_8910d1c1",
+        "filename": "packages/StatementService/src/com/android/statementservice/domain/DomainVerifier.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-01-02T19:37:53Z",
+      "side": 1,
+      "message": "Updated the comment.\n\nRegarding using the network callback, I don\u0027t see how it could be done in this case. What we do for the firewall icon is we register a default network callback for the foreground UID. Here we\u0027d want to register for all UIDs",
+      "parentUuid": "7411e1e4_b78cac4a",
+      "range": {
+        "startLine": 101,
+        "startChar": 58,
+        "endLine": 101,
+        "endChar": 63
+      },
+      "revId": "cf8131ec4c58ad968d354c77af32eeb337d9df2d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
