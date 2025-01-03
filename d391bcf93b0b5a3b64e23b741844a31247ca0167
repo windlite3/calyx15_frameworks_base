@@ -16,6 +16,24 @@
       "message": "Move to `calyx_strings.xml`\"\n\nFor any upstream repo, we don\u0027t modify `strings.xml`. Or, anywhere there\u0027s a `calyx_strings.xml`, that\u0027s what we use.",
       "revId": "d391bcf93b0b5a3b64e23b741844a31247ca0167",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb746945_68e1ee9a",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-03T13:07:23Z",
+      "side": 0,
+      "message": "And actually, even then, we can\u0027t add it here.\n\n22567: fixup! Add empty calyx_strings files | https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/22567\n\nThe empty `calyx_strings.xml` is a weblate leftover.",
+      "parentUuid": "795347ec_a18b984d",
+      "revId": "d391bcf93b0b5a3b64e23b741844a31247ca0167",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
