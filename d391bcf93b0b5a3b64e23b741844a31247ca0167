@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "795347ec_a18b984d",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-03T13:06:06Z",
+      "side": 0,
+      "message": "Move to `calyx_strings.xml`\"\n\nFor any upstream repo, we don\u0027t modify `strings.xml`. Or, anywhere there\u0027s a `calyx_strings.xml`, that\u0027s what we use.",
+      "revId": "d391bcf93b0b5a3b64e23b741844a31247ca0167",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
