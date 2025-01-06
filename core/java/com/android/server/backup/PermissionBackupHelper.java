@@ -26,7 +26,7 @@ import com.android.server.LocalServices;
 
 public class PermissionBackupHelper extends BlobBackupHelper {
     private static final String TAG = "PermissionBackup";
-    private static final boolean DEBUG = false;
+    private static final boolean DEBUG = true;
 
     // current schema of the backup state blob
     private static final int STATE_VERSION = 1;
