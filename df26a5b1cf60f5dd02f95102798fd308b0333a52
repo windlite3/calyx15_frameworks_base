@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d05bdc1b_0ac4fca6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-07T19:17:45Z",
+      "side": 1,
+      "message": "Tests conflict resolutions are broken",
+      "revId": "df26a5b1cf60f5dd02f95102798fd308b0333a52",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
