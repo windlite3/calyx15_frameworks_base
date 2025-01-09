@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71bc2cae_881aa218",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-01-09T21:31:30Z",
+      "side": 1,
+      "message": "I feel very comfortable YOLO\u0027ing this cherry-pick from CalyxOS 6.x.",
+      "revId": "3b04cc0180da2b07a91a43772e555b17b41051b3",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
