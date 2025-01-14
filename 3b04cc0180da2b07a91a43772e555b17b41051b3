@@ -34,6 +34,24 @@
       "parentUuid": "71bc2cae_881aa218",
       "revId": "3b04cc0180da2b07a91a43772e555b17b41051b3",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6efa00c_0dae1a0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-14T22:51:46Z",
+      "side": 1,
+      "message": "Ack, https://gitlab.com/CalyxOS/calyxos/-/issues/2929#note_2289870576",
+      "parentUuid": "cca49999_bbf65f9c",
+      "revId": "3b04cc0180da2b07a91a43772e555b17b41051b3",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
