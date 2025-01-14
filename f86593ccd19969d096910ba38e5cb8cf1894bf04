@@ -16,6 +16,23 @@
       "message": "Not tested",
       "revId": "f86593ccd19969d096910ba38e5cb8cf1894bf04",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9455003_e6a51e71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-14T12:33:33Z",
+      "side": 1,
+      "message": "An alternative option at this point is to just have it in Settings -\u003e Battery, which it was IIRC before our patches.\n\nWhen we first merged this it didn\u0027t look as good, it looks much better now.",
+      "revId": "f86593ccd19969d096910ba38e5cb8cf1894bf04",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
