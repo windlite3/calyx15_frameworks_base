@@ -16,6 +16,24 @@
       "message": "https://review.lineageos.org/c/LineageOS/android_frameworks_base/+/415489/comment/8f1b8e6c_38a261fa/",
       "revId": "2ccb2de880cc112f31ef82244c3f7a9d504e1b31",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72218159_4d45bcd4",
+        "filename": "packages/SystemUI/src/com/android/systemui/qs/tiles/CaffeineTile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-15T20:52:00Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "6ef5dc1f_bd7d9929",
+      "revId": "2ccb2de880cc112f31ef82244c3f7a9d504e1b31",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
