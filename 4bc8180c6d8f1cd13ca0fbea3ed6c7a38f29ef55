@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8929aa63_f3fbda97",
+        "filename": "core/java/com/android/internal/widget/LockPatternUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1216,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-01-16T15:35:06Z",
+      "side": 1,
+      "message": "This new method should actually be part of https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/30935/3",
+      "revId": "4bc8180c6d8f1cd13ca0fbea3ed6c7a38f29ef55",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
