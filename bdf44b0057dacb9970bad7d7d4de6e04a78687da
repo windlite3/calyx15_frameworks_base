@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84225fe7_67e00053",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-01-16T14:20:56Z",
+      "side": 1,
+      "message": "@chirayu@calyxinstitute.org Is the technical blocker (hashtag) considered to be resolved now that the commit message contains more detail?",
+      "revId": "bdf44b0057dacb9970bad7d7d4de6e04a78687da",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
