@@ -33,6 +33,24 @@
       "message": "An alternative option at this point is to just have it in Settings -\u003e Battery, which it was IIRC before our patches.\n\nWhen we first merged this it didn\u0027t look as good, it looks much better now.",
       "revId": "f86593ccd19969d096910ba38e5cb8cf1894bf04",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fde29fa3_798bf26d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-01-22T21:18:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9455003_e6a51e71",
+      "revId": "f86593ccd19969d096910ba38e5cb8cf1894bf04",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
