@@ -69,6 +69,23 @@
       "parentUuid": "ed22b17a_f07bcf7c",
       "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c0c460d_57c8493c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-01-22T21:13:57Z",
+      "side": 1,
+      "message": "Consider abandoning given wording has been added during setup to inform users of AOSP behaviour and that there are technical and UX challenges to modifying/adding code here",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
