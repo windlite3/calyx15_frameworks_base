@@ -34,6 +34,24 @@
       "parentUuid": "37506a94_5e777e29",
       "revId": "f14daff0d83517464a8b058d45af75972f82f4e2",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a284a2b_31d7f245",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-01-22T21:15:46Z",
+      "side": 1,
+      "message": "We risk never initializing compared to crashing on first boot from which it recovers subsequently",
+      "parentUuid": "bf852c77_d22d4d4b",
+      "revId": "f14daff0d83517464a8b058d45af75972f82f4e2",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
