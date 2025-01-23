@@ -16,6 +16,24 @@
       "message": "Does this add a launcher icon then? Or just Settings -\u003e Battery?\n\n The code and commit message makes me think differently than the comment on the other change, confusing me.",
       "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45ad9189_9a8251da",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-23T16:41:42Z",
+      "side": 1,
+      "message": "It doesn\u0027t, because we changed it here https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/29876\n\nIt just felt easier to completely remove the AOSP change since we don\u0027t want the way they handle it. Either way is fine.",
+      "parentUuid": "e3724aed_4d2f6eb4",
+      "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
