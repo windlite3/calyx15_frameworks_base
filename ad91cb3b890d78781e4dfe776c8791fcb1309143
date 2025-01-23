@@ -18,6 +18,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca76c7c3_19ef8a81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-23T11:04:12Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "6d4df9ae_17398984",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fdcb21cd_d839c4b8",
@@ -84,6 +102,42 @@
       "writtenOn": "2025-01-22T21:13:57Z",
       "side": 1,
       "message": "Consider abandoning given wording has been added during setup to inform users of AOSP behaviour and that there are technical and UX challenges to modifying/adding code here",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "924547f5_30dbf563",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-23T11:04:12Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "dea0303b_9b81af09",
+      "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62e3d5c0_037a86f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-23T11:04:12Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "4c0c460d_57c8493c",
       "revId": "ad91cb3b890d78781e4dfe776c8791fcb1309143",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
