@@ -34,6 +34,24 @@
       "parentUuid": "795347ec_a18b984d",
       "revId": "d391bcf93b0b5a3b64e23b741844a31247ca0167",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a001e436_e65b6ce6",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-01-23T20:49:18Z",
+      "side": 0,
+      "message": "What do we want to do? I\u0027ve submitted this as is upstream. If merged, it\u0027ll be like the same downstream. In any case, this is the proper fix for the issue being observed",
+      "parentUuid": "bb746945_68e1ee9a",
+      "revId": "d391bcf93b0b5a3b64e23b741844a31247ca0167",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
