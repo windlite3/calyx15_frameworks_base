@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3724aed_4d2f6eb4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-01-23T11:33:40Z",
+      "side": 1,
+      "message": "Does this add a launcher icon then? Or just Settings -\u003e Battery?\n\n The code and commit message makes me think differently than the comment on the other change, confusing me.",
+      "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
