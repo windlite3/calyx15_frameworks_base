@@ -178,6 +178,30 @@
       },
       "revId": "f5e84444a62603b1407e8714c2b66bff2401856c",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ac30b6f_3cc3867d",
+        "filename": "services/core/java/com/android/server/pm/permission/PermissionManagerServiceImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-02-10T20:57:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d29ca976_641d11b1",
+      "range": {
+        "startLine": 971,
+        "startChar": 36,
+        "endLine": 971,
+        "endChar": 40
+      },
+      "revId": "f5e84444a62603b1407e8714c2b66bff2401856c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
