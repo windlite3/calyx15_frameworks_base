@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6bd866d_e7df6f13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-02-15T17:07:03Z",
+      "side": 1,
+      "message": "Not directly needed, it\u0027s here in case we switch a device from HIDL to AIDL",
+      "revId": "432f7cd60789663c65dde74cab01f5d114250ec9",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
