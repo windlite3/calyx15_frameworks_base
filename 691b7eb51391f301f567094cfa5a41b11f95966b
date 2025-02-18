@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd145038_443ad5a7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-02-18T20:08:44Z",
+      "side": 1,
+      "message": "Nit: it\u0027s no longer other options, but Settings -\u003e Battery",
+      "revId": "691b7eb51391f301f567094cfa5a41b11f95966b",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "076a1bb7_1e118d39",
