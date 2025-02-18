@@ -51,6 +51,24 @@
       "message": "Let\u0027s put it in Settings -\u003e Battery",
       "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba209116_c7b639c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-02-18T20:12:27Z",
+      "side": 1,
+      "message": "We can pick this and after this pick https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/34415/",
+      "parentUuid": "d56589cd_1ddedfad",
+      "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
