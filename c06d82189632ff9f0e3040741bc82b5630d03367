@@ -34,6 +34,23 @@
       "parentUuid": "e3724aed_4d2f6eb4",
       "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d56589cd_1ddedfad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-02-18T20:09:59Z",
+      "side": 1,
+      "message": "Let\u0027s put it in Settings -\u003e Battery",
+      "revId": "c06d82189632ff9f0e3040741bc82b5630d03367",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
