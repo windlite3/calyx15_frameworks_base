@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92bddf6b_df30098a",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 11323,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-02-19T19:30:31Z",
+      "side": 0,
+      "message": "Unrelated",
+      "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2619275a_61a0e68b",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 11332,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-02-19T19:30:31Z",
+      "side": 0,
+      "message": "Unrelated",
+      "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4ee4818_8b759c33",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 24510,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-02-19T19:30:31Z",
+      "side": 0,
+      "message": "Unrelated",
+      "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
