@@ -18,6 +18,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27bf17d7_fc31bf05",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 11323,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-02-19T20:46:05Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "92bddf6b_df30098a",
+      "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2619275a_61a0e68b",
@@ -35,6 +53,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f192a471_94b8c0d8",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 11332,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-02-19T20:46:05Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "2619275a_61a0e68b",
+      "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a4ee4818_8b759c33",
@@ -48,6 +84,24 @@
       "writtenOn": "2025-02-19T19:30:31Z",
       "side": 0,
       "message": "Unrelated",
+      "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad1f57b7_95c741a3",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 24510,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-02-19T20:46:05Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "a4ee4818_8b759c33",
       "revId": "839ab3b7061b561c8c2c010df08d714a36862e9f",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
