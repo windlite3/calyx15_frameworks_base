@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9999c5bd_ba2f38ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-02-21T15:04:59Z",
+      "side": 1,
+      "message": "```\n02-21 13:11:20.671  3715  3715 W PackageManager: Failed to parse /system/framework/framework-res.apk: /system/framework/framework-res.apk (at Binary XML file line #6998): \u003cattribution\u003e does not specify android:label\n02-21 13:11:20.672  3715  3715 I Watchdog: Resuming HandlerChecker: main thread for reason: packagemanagermain. Pause count: 0\n02-21 13:11:20.672  3715  3715 E System  : ******************************************\n02-21 13:11:20.672  3715  3715 E System  : ************ Failure starting system services\n02-21 13:11:20.672  3715  3715 E System  : java.lang.IllegalStateException: Failed to load frameworks package; check log for warnings\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.pm.InitAppsHelper.scanSystemDirs(InitAppsHelper.java:338)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.pm.InitAppsHelper.initSystemApps(InitAppsHelper.java:178)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.pm.PackageManagerService.\u003cinit\u003e(PackageManagerService.java:2286)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.pm.PackageManagerService.main(PackageManagerService.java:1754)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.SystemServer.startBootstrapServices(SystemServer.java:1278)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.SystemServer.run(SystemServer.java:949)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.server.SystemServer.main(SystemServer.java:672)\n02-21 13:11:20.672  3715  3715 E System  :      at java.lang.reflect.Method.invoke(Native Method)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:591)\n02-21 13:11:20.672  3715  3715 E System  :      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:849)\n02-21 13:11:20.672  3715  3715 V SystemServerTiming: StartPackageManagerService took to complete: 3080ms\n02-21 13:11:20.672  3715  3715 E Zygote  : System zygote died with fatal exception\n02-21 13:11:20.672  3715  3715 E Zygote  : java.lang.IllegalStateException: Failed to load frameworks package; check log for warnings\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.pm.InitAppsHelper.scanSystemDirs(InitAppsHelper.java:338)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.pm.InitAppsHelper.initSystemApps(InitAppsHelper.java:178)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.pm.PackageManagerService.\u003cinit\u003e(PackageManagerService.java:2286)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.pm.PackageManagerService.main(PackageManagerService.java:1754)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.SystemServer.startBootstrapServices(SystemServer.java:1278)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.SystemServer.run(SystemServer.java:949)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.server.SystemServer.main(SystemServer.java:672)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at java.lang.reflect.Method.invoke(Native Method)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:591)\n02-21 13:11:20.672  3715  3715 E Zygote  :      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:849)\n\n```",
+      "revId": "a7f5c96339c37066610cf875544efdb182b6a696",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
