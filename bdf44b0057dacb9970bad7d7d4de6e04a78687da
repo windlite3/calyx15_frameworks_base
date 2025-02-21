@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "73ea3b8c_963f0feb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-02-21T15:58:45Z",
+      "side": 1,
+      "message": "Why would we rely on those callbacks? \nTo reach to blocked status changes rather than policy changes - ok.\n\nWhy do we want to do that though? How is that needed? Better? Faster? etc.\n\nIt helps when looking at and reviewing changes to know the intended outcome, as that\u0027s not always going to be immediately apparent from the code changes, which is what the above is describing.",
+      "revId": "bdf44b0057dacb9970bad7d7d4de6e04a78687da",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "84225fe7_67e00053",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 6
@@ -14,6 +31,24 @@
       "writtenOn": "2025-01-16T14:20:56Z",
       "side": 1,
       "message": "@chirayu@calyxinstitute.org Is the technical blocker (hashtag) considered to be resolved now that the commit message contains more detail?",
+      "revId": "bdf44b0057dacb9970bad7d7d4de6e04a78687da",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a557ec7_9d9572fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-02-21T15:58:45Z",
+      "side": 1,
+      "message": "Sure. My questions still remain unanswered, but that doesn\u0027t have to be a blocker.",
+      "parentUuid": "84225fe7_67e00053",
       "revId": "bdf44b0057dacb9970bad7d7d4de6e04a78687da",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
