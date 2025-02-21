@@ -12895,11 +12895,7 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
 
     private @UserIdInt int getLogoutUserIdUnchecked() {
         synchronized (getLockObject()) {
-            final int logoutUserId = mLogoutUserId;
-            if (logoutUserId == UserHandle.USER_NULL) {
-                return UserHandle.USER_SYSTEM;
-            }
-            return logoutUserId;
+            return mLogoutUserId;
         }
     }
 
@@ -13024,10 +13020,7 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
     private int logoutUserUnchecked(@UserIdInt int userIdToStop) {
         int logoutUserId = getLogoutUserIdUnchecked();
         if (logoutUserId == UserHandle.USER_NULL) {
-            // Could happen on devices using headless system user mode when called before calling
-            // switchUser() or startUserInBackground() first
-            Slogf.w(LOG_TAG, "logoutUser(): could not determine which user to switch to");
-            return UserManager.USER_OPERATION_ERROR_UNKNOWN;
+            logoutUserId = UserHandle.USER_SYSTEM;
         }
         final long id = mInjector.binderClearCallingIdentity();
         try {
@@ -19538,7 +19531,7 @@ public class DevicePolicyManagerService extends IDevicePolicyManager.Stub {
         }
         synchronized (getLockObject()) {
             ActiveAdmin deviceOwner = getDeviceOwnerAdminLocked();
-            return (deviceOwner == null) || deviceOwner.isLogoutEnabled;
+            return (deviceOwner != null) && deviceOwner.isLogoutEnabled;
         }
     }
 

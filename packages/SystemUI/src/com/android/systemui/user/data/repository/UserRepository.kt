@@ -269,7 +269,7 @@ constructor(
             }
             .filterNotNull()
             .onStart { emit(Unit) }
-            .map { _ -> devicePolicyManager.isLogoutEnabled() }
+            .map { _ -> true }
             .flowOn(backgroundDispatcher)
 
     @SuppressLint("MissingPermission")
