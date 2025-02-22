@@ -68,6 +68,8 @@ import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.annotation.UserIdInt;
 import android.app.ActivityManager;
+import android.app.admin.DeviceAdminReceiver;
+import android.app.admin.DevicePolicyManager;
 import android.app.admin.DevicePolicyManagerInternal;
 import android.companion.virtual.VirtualDeviceManager;
 import android.content.ComponentName;
@@ -138,6 +140,7 @@ import com.android.internal.util.CollectionUtils;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.internal.util.Preconditions;
 import com.android.modules.utils.TypedXmlSerializer;
+import com.android.server.LocalServices;
 import com.android.server.ondeviceintelligence.OnDeviceIntelligenceManagerInternal;
 import com.android.server.pm.dex.DexManager;
 import com.android.server.pm.dex.PackageDexUsage;
@@ -1535,7 +1538,45 @@ public class ComputerEngine implements Computer {
                     mSettings.getSettingBase(UserHandle.getAppId(callingUid));
             if (state.isHidden() && callingSetting != null && (callingSetting.getFlags() &
                     ApplicationInfo.FLAG_SYSTEM) != ApplicationInfo.FLAG_SYSTEM) {
-                return null;
+                boolean shouldFilterApplication = true;
+                Intent intent = new Intent(DeviceAdminReceiver.ACTION_DEVICE_ADMIN_ENABLED);
+                int callingUserId = UserHandle.getUserId(callingUid);
+                PackageManager packageManager = mContext.getPackageManager();
+                if (packageManager != null) {
+                    for (ResolveInfo resolveInfo :
+                            packageManager.queryBroadcastReceiversAsUser(intent,
+                                    PackageManager.GET_META_DATA
+                                            | PackageManager.MATCH_DISABLED_UNTIL_USED_COMPONENTS,
+                                    callingUserId)) {
+                        if (resolveInfo.getComponentInfo().applicationInfo.uid == callingUid) {
+                            shouldFilterApplication = false;
+                            break;
+                        }
+                    }
+                }
+                DevicePolicyManager devicePolicyManager = mContext.getSystemService(
+                        DevicePolicyManager.class);
+                if (devicePolicyManager != null) {
+                    List<ComponentName> activeAdmins = devicePolicyManager.getActiveAdminsAsUser(
+                            callingUserId);
+                    if (activeAdmins != null) {
+                        for (ComponentName componentName : activeAdmins) {
+                            try {
+                                if (packageManager.getPackageUidAsUser(
+                                        componentName.getPackageName(),
+                                        callingUserId) == callingUid) {
+                                    shouldFilterApplication = false;
+                                    break;
+                                }
+                            } catch (PackageManager.NameNotFoundException e) {
+
+                            }
+                        }
+                    }
+                }
+                if (shouldFilterApplication) {
+                    return null;
+                }
             } else if (ps.isSystem()) {
                 flags |= MATCH_ANY_USER;
             }
