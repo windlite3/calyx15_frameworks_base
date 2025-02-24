@@ -2086,7 +2086,8 @@ public class UserBackupManagerService {
                 if (MORE_DEBUG) {
                     Slog.d(TAG, addUserIdToLogMessage(mUserId, "Killing agent host process"));
                 }
-                mActivityManager.killApplicationProcess(processName, app.uid);
+                mActivityManagerInternal.killAndMaybeRestartProcessUsedInBackup(
+                        processName, app.uid);
             } else {
                 if (MORE_DEBUG) {
                     Slog.d(
