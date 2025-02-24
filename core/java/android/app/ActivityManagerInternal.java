@@ -1354,6 +1354,10 @@ public abstract class ActivityManagerInternal {
     public abstract void killApplicationSync(String pkgName, int appId, int userId,
             String reason, int exitInfoReason);
 
+<<<<<<< PATCH SET (15b81f Restart apps that were stopped by backup)
+    @Nullable
+    public abstract void killAndMaybeRestartProcessUsedInBackup(String processName, int uid);
+=======
     /**
      * Queries the offset data for a given method on a process.
      * @hide
@@ -1370,9 +1374,15 @@ public abstract class ActivityManagerInternal {
      * @hide
      */
     public abstract void addCreatorToken(Intent intent, String creatorPackage);
+>>>>>>> BASE      (f726f6 Allow use of a separate process for app backup)
 
     public static boolean enableBackupAgentInSeparateProcess() {
         return SystemProperties.getBoolean("persist.testing.backup_agent_in_separate_process",
+                false);
+    }
+
+    public static boolean enableRestartProcessesAfterBackup() {
+        return SystemProperties.getBoolean("persist.testing.restart_processes_after_backup",
                 false);
     }
 }

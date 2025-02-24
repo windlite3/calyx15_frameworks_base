@@ -1996,6 +1996,45 @@ public class UserBackupManagerService {
         return mOperationStorage.isBackupOperationInProgress();
     }
 
+<<<<<<< PATCH SET (15b81f Restart apps that were stopped by backup)
+    /** Unbind the backup agent and kill the app if it's a non-system app. */
+    public void tearDownAgentAndKill(ApplicationInfo app) {
+        if (app == null) {
+            // Null means the system package, so just quietly move on.  :)
+            return;
+        }
+
+        try {
+            // unbind and tidy up even on timeout or failure, just in case
+            mActivityManager.unbindBackupAgent(app);
+
+            // The agent was running with a stub Application object, so shut it down.
+            // !!! We hardcode the confirmation UI's package name here rather than use a
+            //     manifest flag!  TODO something less direct.
+            final String processName = enableBackupAgentInSeparateProcess()
+                    ? app.processName + ":BackupAgent" : app.processName;
+            if (!UserHandle.isCore(app.uid)
+                    && !app.packageName.equals("com.android.backupconfirm")) {
+                if (MORE_DEBUG) {
+                    Slog.d(TAG, addUserIdToLogMessage(mUserId, "Killing agent host process"));
+                }
+                mActivityManagerInternal.killAndMaybeRestartProcessUsedInBackup(
+                        processName, app.uid);
+            } else {
+                if (MORE_DEBUG) {
+                    Slog.d(
+                            TAG,
+                            addUserIdToLogMessage(
+                                    mUserId, "Not killing after operation: " + processName));
+                }
+            }
+        } catch (RemoteException e) {
+            Slog.d(TAG, addUserIdToLogMessage(mUserId, "Lost app trying to shut down"));
+        }
+    }
+
+=======
+>>>>>>> BASE      (f726f6 Allow use of a separate process for app backup)
     // ----- Full-data backup scheduling -----
 
     /**

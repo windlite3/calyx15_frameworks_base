@@ -6856,7 +6856,7 @@ public final class ActiveServices {
                 }
             }
             if (finishing) {
-                if (r.app != null && !r.app.isPersistent()) {
+                if (r.app != null && !r.app.isPersistent() && !r.app.getShouldRestartOnce()) {
                     stopServiceAndUpdateAllowlistManagerLocked(r);
                 }
                 r.setProcess(null, null, 0, null);
@@ -7299,8 +7299,13 @@ public final class ActiveServices {
 
             // Unless the process is persistent, this process record is going away,
             // so make sure the service is cleaned out of it.
+<<<<<<< PATCH SET (15b81f Restart apps that were stopped by backup)
+            if (!app.isPersistent() && !app.getShouldRestartOnce()) {
+                psr.stopService(sr);
+=======
             if (!app.isPersistent()) {
                 mAm.mProcessStateController.stopService(psr, sr);
+>>>>>>> BASE      (f726f6 Allow use of a separate process for app backup)
                 psr.updateBoundClientUids();
             }
 
