@@ -14029,7 +14029,12 @@ public class ActivityManagerService extends IActivityManager.Stub
                             ? new ComponentName(app.packageName, app.backupAgentName)
                             : new ComponentName("android", "FullBackupAgent");
 
-            final String processName = enableBackupAgentInSeparateProcess()
+            final boolean shouldUseSeparateProcess =
+                    enableBackupAgentInSeparateProcess()
+                    && !UserHandle.isCore(app.uid)
+                    && !app.packageName.equals("com.android.backupconfirm");
+            // Sync the above conditions with UserBackupManagerService.tearDownAgentAndKill()
+            final String processName = shouldUseSeparateProcess
                     ? app.processName + ":BackupAgent" : app.processName;
             ProcessRecord proc = getProcessRecordLocked(processName, app.uid);
             boolean isProcessStarted = proc != null;
