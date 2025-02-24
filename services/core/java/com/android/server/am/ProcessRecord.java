@@ -449,6 +449,12 @@ class ProcessRecord implements WindowProcessListener {
     @GuardedBy("mService")
     volatile boolean mWasForceStopped;
 
+    /**
+     * When process dies, restart it like a persistent process, but only once.
+     * This is used when processes are killed following backup to ensure they are restarted.
+     */
+    volatile boolean mShouldRestartOnce = false;
+
     void setStartParams(int startUid, HostingRecord hostingRecord, String seInfo,
             long startUptime, long startElapsedTime) {
         this.mStartUid = startUid;
@@ -827,6 +833,14 @@ class ProcessRecord implements WindowProcessListener {
     @GuardedBy("mService")
     void setPendingStart(boolean pendingStart) {
         mPendingStart = pendingStart;
+    }
+
+    public void setShouldRestartOnce(boolean value) {
+        mShouldRestartOnce = value;
+    }
+
+    public boolean getShouldRestartOnce() {
+        return mShouldRestartOnce;
     }
 
     @GuardedBy("mService")
