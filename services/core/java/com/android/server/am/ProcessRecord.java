@@ -69,6 +69,7 @@ import com.android.server.wm.WindowProcessController;
 import com.android.server.wm.WindowProcessListener;
 
 import java.io.PrintWriter;
+import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.Consumer;
@@ -448,6 +449,10 @@ class ProcessRecord implements WindowProcessListener {
     /** Whether the app was launched from a stopped state and is being unstopped. */
     @GuardedBy("mService")
     volatile boolean mWasForceStopped;
+
+    /** When process dies, restart it once */
+    @GuardedBy("mService")
+    AtomicBoolean mShouldRestartOnce;
 
     void setStartParams(int startUid, HostingRecord hostingRecord, String seInfo,
             long startUptime, long startElapsedTime) {
@@ -1713,5 +1718,13 @@ class ProcessRecord implements WindowProcessListener {
             ProcessRecord provider = cpc.provider.proc;
             consumer.accept(provider);
         }
+    }
+
+    public void setShouldRestartOnce(boolean value) {
+        mShouldRestartOnce.set(value);
+    }
+
+    public boolean getAndResetShouldRestartOnce() {
+        return mShouldRestartOnce.getAndSet(false);
     }
 }

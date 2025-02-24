@@ -1325,6 +1325,9 @@ public abstract class ActivityManagerInternal {
     public abstract void killApplicationSync(String pkgName, int appId, int userId,
             String reason, int exitInfoReason);
 
+    @Nullable
+    public abstract void killAndMaybeRestartProcessUsedInBackup(String processName, int uid);
+
     public static boolean enableBackupAgentInSeparateProcess() {
         return SystemProperties.getBoolean("persist.testing.backup_agent_in_separate_process",
                 false);

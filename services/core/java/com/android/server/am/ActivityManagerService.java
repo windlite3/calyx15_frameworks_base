@@ -13416,6 +13416,9 @@ public class ActivityManagerService extends IActivityManager.Stub
             // Cancel pending frozen task and clean up frozen record if there is any.
             mOomAdjuster.mCachedAppOptimizer.onCleanupApplicationRecordLocked(app);
         }
+        if (app.getAndResetShouldRestartOnce()) {
+            restart = true;
+        }
         mAppProfiler.onCleanupApplicationRecordLocked(app);
         mBroadcastQueue.onApplicationCleanupLocked(app);
         clearProcessForegroundLocked(app);
@@ -17963,6 +17966,43 @@ public class ActivityManagerService extends IActivityManager.Stub
                         /* doit= */ true, /* evenPersistent= */ false,
                         /* uninstalling= */ false, /* packageStateStopped= */ false,
                         userId, reason, exitInfoReason);
+            }
+        }
+
+        /**
+         * Kill a process and then, if it wasn't created specifically for backup use, indicate that
+         * it should be restarted.
+         * <br/>
+         * This method replicates the important parts of killApplicationProcess to prevent needing
+         * to fetch the process record again or potentially risk getting a different result, since
+         * we already have the record here.
+         */
+        @Override
+        public void killAndMaybeRestartProcessUsedInBackup(String processName, int uid) {
+            synchronized (ActivityManagerService.this) {
+                final ProcessRecord proc = getProcessRecordLocked(processName, uid);
+                final IApplicationThread thread;
+                if (proc == null || ((thread = proc.getThread()) == null)) {
+                    // Same logic as used in killApplicationProcess.
+                    Slog.w(TAG, "Process/uid not found attempting kill/possible-restart of "
+                            + processName + " / " + uid);
+                    return;
+                }
+
+                // Don't restart if we started it, based on the hosting record. Otherwise, do!
+                final HostingRecord hostingRecord = proc.getHostingRecord();
+                boolean doRestart = hostingRecord == null
+                        || !HostingRecord.HOSTING_TYPE_BACKUP.equals(hostingRecord.getType());
+                if (doRestart) {
+                    proc.setShouldRestartOnce(true);
+                }
+
+                // Do what killApplicationProcess does.
+                try {
+                    thread.scheduleSuicide();
+                } catch (RemoteException e) {
+                    // ignored
+                }
             }
         }
     }
