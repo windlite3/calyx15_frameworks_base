@@ -2076,13 +2076,14 @@ public class UserBackupManagerService {
             // unbind and tidy up even on timeout or failure, just in case
             mActivityManager.unbindBackupAgent(app);
 
+            final String processName = enableBackupAgentInSeparateProcess()
+                    ? app.processName + ":BackupAgent" : app.processName;
             // The agent was running with a stub Application object, so shut it down.
             // !!! We hardcode the confirmation UI's package name here rather than use a
             //     manifest flag!  TODO something less direct.
-            final String processName = enableBackupAgentInSeparateProcess()
-                    ? app.processName + ":BackupAgent" : app.processName;
             if (!UserHandle.isCore(app.uid)
                     && !app.packageName.equals("com.android.backupconfirm")) {
+                // Sync the above conditions with ActivityManagerService.bindBackupAgent()
                 if (MORE_DEBUG) {
                     Slog.d(TAG, addUserIdToLogMessage(mUserId, "Killing agent host process"));
                 }
