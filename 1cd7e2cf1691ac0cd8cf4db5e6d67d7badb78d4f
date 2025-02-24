@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d53f8277_3128a446",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 17982,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-02-24T22:17:54Z",
+      "side": 1,
+      "message": "Might be worth checking `enableBackupAgentInSeparateProcess()` and simply calling `killApplicationProcess()` if it\u0027s true, and skipping the rest. The result *should* be the same either way though, if I understand it correctly, because processes that we start for backup should *always* have the hosting record that we check here to decide not to restart the process.",
+      "revId": "1cd7e2cf1691ac0cd8cf4db5e6d67d7badb78d4f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
