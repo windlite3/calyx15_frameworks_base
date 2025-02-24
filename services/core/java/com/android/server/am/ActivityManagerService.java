@@ -17965,6 +17965,28 @@ public class ActivityManagerService extends IActivityManager.Stub
                         userId, reason, exitInfoReason);
             }
         }
+
+        @Override
+        public Runnable getNonBackupProcessRestarter(String processName, int uid) {
+            synchronized (ActivityManagerService.this) {
+                final ProcessRecord proc = getProcessRecordLocked(processName, uid);
+                if (proc == null || HostingRecord.HOSTING_TYPE_BACKUP.equals(
+                        proc.getHostingRecord().getType())) {
+                    return null;
+                }
+                final String name = proc.processName;
+                final ApplicationInfo appInfo = proc.getApplicationInfo();
+                final HostingRecord hostingRecord = proc.getHostingRecord();
+                final boolean isolated = proc.isolated;
+                return () -> mHandler.post(() -> {
+                    synchronized (ActivityManagerService.this) {
+                        startProcessLocked(name, appInfo, /* knownToBeDead */ false,
+                                /* intentFlags */ 0, hostingRecord, ZYGOTE_POLICY_FLAG_EMPTY,
+                                /* allowWhileBooting */ false, isolated);
+                    }
+                });
+            }
+        }
     }
 
     long inputDispatchingTimedOut(int pid, final boolean aboveSystem, TimeoutRecord timeoutRecord) {

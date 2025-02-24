@@ -2087,7 +2087,25 @@ public class UserBackupManagerService {
                 if (MORE_DEBUG) {
                     Slog.d(TAG, addUserIdToLogMessage(mUserId, "Killing agent host process"));
                 }
+                // Get the current process record to see if we started it.
+                final Runnable processRestarter = mActivityManagerInternal
+                        .getNonBackupProcessRestarter(processName, app.uid);
                 mActivityManager.killApplicationProcess(processName, app.uid);
+                if (processRestarter != null) {
+                    // Since we did not start the process we just killed, we should be polite and
+                    // start it back up.
+                    if (!enableBackupAgentInSeparateProcess()) {
+                        // Only start if backup agent doesn't run in a separate process.
+                        // Otherwise, there app's main process shouldn't have been killed anyway.
+                        Slog.i(TAG, "Re-starting killed process " + processName + ", uid="
+                                + app.uid);
+                        processRestarter.run();
+                    }
+                } else if (enableBackupAgentInSeparateProcess()) {
+                    Slog.w(TAG, "enableBackupAgentInSeparateProcess, but we did not start this"
+                            + " backup process. How is this possible? processName=" + processName
+                            + ", uid=" + app.uid);
+                }
             } else {
                 if (MORE_DEBUG) {
                     Slog.d(
