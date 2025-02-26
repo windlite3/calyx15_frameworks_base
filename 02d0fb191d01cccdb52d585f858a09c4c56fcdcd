@@ -16,6 +16,24 @@
       "message": "Not working. \n```\n$ adb logcat -v uid | grep -E \u0027Start proc.*mullvad|freezing.*mullvad\u0027\n02-24 18:01:02.176  1000   584   622 I ActivityManager: Start proc 1478:net.mullvad.mullvadvpn/u0a235 for service {net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.service.MullvadVpnService}\n02-24 18:06:43.766  1000   584   622 I ActivityManager: Start proc 6059:net.mullvad.mullvadvpn/u0a235 for restart net.mullvad.mullvadvpn\n02-24 18:06:54.363  1000   584   692 D ActivityManager: freezing 6059 net.mullvad.mullvadvpn\n```\n\nIt \"restarts\" it, but it freezes it and seemingly doesn\u0027t start the service. Doesn\u0027t work.",
       "revId": "02d0fb191d01cccdb52d585f858a09c4c56fcdcd",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b187e846_2b230a37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-02-26T00:12:12Z",
+      "side": 1,
+      "message": "Changed the approach",
+      "parentUuid": "122cfa95_1ad354fd",
+      "revId": "02d0fb191d01cccdb52d585f858a09c4c56fcdcd",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
