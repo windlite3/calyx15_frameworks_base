@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="header">Statistiques de la batterie</string>
+    <string name="display_dashboard_summary">Visualiser l\'utilisation détaillée de la batterie</string>
+    <string name="app_name">Batterie Stats</string>
+</resources>
