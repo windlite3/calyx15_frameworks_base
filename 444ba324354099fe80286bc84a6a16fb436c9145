@@ -70,6 +70,24 @@
       "parentUuid": "7ed42a45_3c41ce9b",
       "revId": "444ba324354099fe80286bc84a6a16fb436c9145",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80b80a6f_85d9a86b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2025-03-04T21:34:56Z",
+      "side": 1,
+      "message": "Another observable effect: The suggestion popup (clicking on an unknown word in a text input) now also tints the background properly - though the text color stays the same for both themes (black), but that\u0027s still way better than the light text on light popup we have without either my (https://review.lineageos.org/c/LineageOS/android_frameworks_base/+/420824) or this change",
+      "parentUuid": "b971f953_6656b598",
+      "revId": "444ba324354099fe80286bc84a6a16fb436c9145",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
