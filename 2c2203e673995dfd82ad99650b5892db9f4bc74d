@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3f9c128_8de49276",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/ui/view/layout/sections/KeyguardSliceViewSection.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-03-06T17:20:38Z",
+      "side": 1,
+      "message": "```suggestion\n                    context.resources.getDimensionPixelSize(customR.dimen.status_view_margin_horizontal),\n```",
+      "range": {
+        "startLine": 62,
+        "startChar": 60,
+        "endLine": 62,
+        "endChar": 61
+      },
+      "revId": "2c2203e673995dfd82ad99650b5892db9f4bc74d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
