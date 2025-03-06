@@ -68,7 +68,6 @@ public class BatteryConsumerPickerActivity extends CollapsingToolbarBaseActivity
         super.onCreate(icicle);
 
         setContentView(R.layout.battery_consumer_picker_layout);
-        setSupportActionBar(findViewById(R.id.toolbar));
 
         mSwipeRefreshLayout = findViewById(R.id.swipe_refresh);
         mSwipeRefreshLayout.setRefreshing(true);
