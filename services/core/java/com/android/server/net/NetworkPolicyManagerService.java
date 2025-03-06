@@ -1522,6 +1522,19 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
             }
         }
 
+        private boolean isSystemApp(int uid) {
+            final String packageName = getPackageForUid(uid);
+            if (packageName == null) return false;
+            final ApplicationInfo appInfo;
+            try {
+                appInfo = mContext.getPackageManager().getApplicationInfo(packageName,
+                        PackageManager.MATCH_UNINSTALLED_PACKAGES);
+            } catch (PackageManager.NameNotFoundException ignored) {
+                return false;
+            }
+            return appInfo.isSystemApp();
+        }
+
         /**
          * Whether the user (or parent user, if a profile) has the "Allow internet for new installs"
          * setting turned off in the Firewall.
