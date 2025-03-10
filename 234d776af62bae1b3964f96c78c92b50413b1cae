@@ -34,6 +34,24 @@
       "parentUuid": "62a47b96_783e153a",
       "revId": "234d776af62bae1b3964f96c78c92b50413b1cae",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23513269_9209ac09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-10T20:06:44Z",
+      "side": 1,
+      "message": "Oops, that last command output should be \"Error: couldn\u0027t remove user id 10\" not 12.",
+      "parentUuid": "34c1c7bc_a009d454",
+      "revId": "234d776af62bae1b3964f96c78c92b50413b1cae",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
