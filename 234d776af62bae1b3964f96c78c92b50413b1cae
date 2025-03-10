@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62a47b96_783e153a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-10T19:32:01Z",
+      "side": 1,
+      "message": "This looks fine, but I\u0027m not sure how to confirm it works without having garlic-level.",
+      "revId": "234d776af62bae1b3964f96c78c92b50413b1cae",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
