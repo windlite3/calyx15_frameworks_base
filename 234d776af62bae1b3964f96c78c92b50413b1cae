@@ -16,6 +16,24 @@
       "message": "This looks fine, but I\u0027m not sure how to confirm it works without having garlic-level.",
       "revId": "234d776af62bae1b3964f96c78c92b50413b1cae",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34c1c7bc_a009d454",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-10T20:05:46Z",
+      "side": 1,
+      "message": "Here is how to test this.\n\nFirst, check to be sure that this change doesn\u0027t unintentionally break the security of other DPCs:\n1. Ideally, start from a factory reset. Otherwise, have no work profiles or accounts set up on the device.\n2. Enable multiple profile support with `adb shell setprop persist.testing.multiple_work_profiles true`.\n3. Install [TestDPC](https://github.com/googlesamples/android-testdpc/releases/tag/v9.0.12).\n4. Set up a Test DPC work profile using its app drawer entry for doing so. Can keep everything at defaults.\n5. Create a second work profile with Bellis (Work Profile app).\n6. Set Test DPC as the device\u0027s organization owner:\n    ```\n    adb shell dpm mark-profile-owner-on-organization-owned-device --user 10 com.afwsamples.testdpc/.DeviceAdminReceiver\n    ```\n7. Run `adb shell pm list users` where Test DPC should be user 10 and Bellis user 11.\n8. Run `adb shell pm remove-user 11`. Get \"Error: couldn\u0027t remove user id 11\". The same is true for user ID 10.\n\nNow, test the behavior for Bellis (for which this change adds an accommodation):\n1. Ideally, start from a factory reset. Otherwise, open Bellis (Work Profile app) on the work side to remove its work profile, and open Test DPC on the work side to \"Remove work profile\" for that too.\n2. Enable multiple profile support with `adb shell setprop persist.testing.multiple_work_profiles true` if it hasn\u0027t already been set since resetting.\n3. Create a new work profile with Bellis.\n4. Create an additional new work profile with Bellis.\n5. Run `adb shell pm list users` to figure out which user ID to use for the instance of Bellis on the first work profile. Here, we assume it is 10, but if you did not factory reset, it may not be.\n6. Set Bellis at the device\u0027s organization owner (maybe use something other than 10 depending on the above):\n    ```\n    adb shell dpm mark-profile-owner-on-organization-owned-device --user 10 org.calyxos.bellis/.BasicDeviceAdminReceiver\n    ```\n7. Try to remove the additional profile (here we assume user ID 11): `adb shell pm remove-user 11`. You should receive \"Success: removed user\".\n8. Try to remove the main Bellis profile (here we assume user ID 10 again): `adb shell pm remove-user 10`. You should receive \"Error: couldn\u0027t remove user id 12\".",
+      "parentUuid": "62a47b96_783e153a",
+      "revId": "234d776af62bae1b3964f96c78c92b50413b1cae",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
