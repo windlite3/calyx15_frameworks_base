@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9828e364_d18e2e85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-10T18:29:29Z",
+      "side": 1,
+      "message": "So if I understand correctly, this is an entirely cosmetic change, like *purely* cosmetic and nothing more.\n\nOn stock, even with 15 QPR2 today, when you pin an app - or when you are in the setup wizard - and you press a volume button, the volume slider appears as usual, but the \"...\" portion is intentionally missing, and the bottom isn\u0027t rounded anymore; it\u0027s just flat/rectangular, which looks kind of ugly.\n\nWell, if so, then yeah, this works to fix that.",
+      "revId": "394949afe1db1deba1c6ef1e598fc4277ff9a3f8",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
