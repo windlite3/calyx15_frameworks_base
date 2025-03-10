@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acdf3582_f99fd4a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-10T18:30:31Z",
+      "side": 1,
+      "message": "Working on Pixel 7a lynx.",
+      "revId": "cbf475a71894391b771785fd81173f60cf612947",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
