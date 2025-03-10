@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "893262dc_5afa554b",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5453,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-10T19:10:41Z",
+      "side": 1,
+      "message": "@olivercscott@gmail.com Similar here to my last comment on setUidsAllowedOnRestrictedNetworks, the change in this section may be a handy fix for removing special permission from apps that are uninstalled (so that they don\u0027t roll over to newly-installed apps that could gain the same uid), but this isn\u0027t really tied to our firewall itself anymore so could be a separate change, yes?",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fbe2751d_c16fcda5",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 2
