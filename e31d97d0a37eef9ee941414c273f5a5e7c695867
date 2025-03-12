@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1d014443_fff65421",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5453,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-03-12T18:59:18Z",
+      "side": 1,
+      "message": "Yeah, I\u0027d be fine with this being a separate change or even removed if not needed any longer",
+      "parentUuid": "893262dc_5afa554b",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fbe2751d_c16fcda5",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2025-03-10T19:07:38Z",
       "side": 1,
       "message": "@olivercscott@gmail.com Looks like these DPMS changes are all to facilitate setUidsAllowedOnRestrictedNetworks, which is no longer involved in our firewall, so they shouldn\u0027t be needed anymore, right?\n\n(Okay if they stay in too for now, not a blocker.)",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dd16f41_4dedb009",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 21638,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-03-12T18:59:18Z",
+      "side": 1,
+      "message": "I think this was originally introduced due to DPM apps not triggering the PACKAGE_ADDED broadcast or doing so too late in which case they were set as being firewalled by default and would break their provisioning if it relied on internet connectivity which many do. If that scenario works without this code anymore, I\u0027m fine with the removal",
+      "parentUuid": "fbe2751d_c16fcda5",
       "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
