@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2c9c5525_4f39270e",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5453,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-12T19:02:52Z",
+      "side": 1,
+      "message": "Thanks. I should add I am 75% sure we don\u0027t need this change (or the one from the other comment) but not 100% without testing. I did check around the code, but it\u0027s been so long since I actively worked on this that I\u0027m not confident enough to trust that alone.",
+      "parentUuid": "893262dc_5afa554b",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fbe2751d_c16fcda5",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 2
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "I think this was originally introduced due to DPM apps not triggering the PACKAGE_ADDED broadcast or doing so too late in which case they were set as being firewalled by default and would break their provisioning if it relied on internet connectivity which many do. If that scenario works without this code anymore, I\u0027m fine with the removal",
       "parentUuid": "fbe2751d_c16fcda5",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39f93fd6_daab988a",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 21638,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-12T19:02:52Z",
+      "side": 1,
+      "message": "At the time that was tested, our firewall was using setUidsAllowedOnRestrictedNetworks as its method of allowing apps to have network access at all, right? But now we\u0027re just using POLICY_REJECT_ALL for our firewall, so apps can be missing from this list and still get online.\n\nIf I\u0027m not confused somewhere, then I think yeah, this can be removed.",
+      "parentUuid": "4dd16f41_4dedb009",
       "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
