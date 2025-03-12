@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc3d4bb5_b5a4fa9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-12T03:01:50Z",
+      "side": 1,
+      "message": "Works. I would propose we have this behavior on by default for feature update.",
+      "revId": "9075b89ce346d4337692bd8d8b030c685eca26c0",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
