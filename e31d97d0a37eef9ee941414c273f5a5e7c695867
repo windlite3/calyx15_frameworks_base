@@ -105,6 +105,24 @@
       "parentUuid": "4dd16f41_4dedb009",
       "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "599dcdad_0d7742b8",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 21638,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-03-12T19:06:29Z",
+      "side": 1,
+      "message": "Indeed, that was the main method of allowing apps to have network access",
+      "parentUuid": "39f93fd6_daab988a",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
