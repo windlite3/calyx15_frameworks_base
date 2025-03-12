@@ -74,6 +74,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "68d15ca8_7a6328e6",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5453,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-03-12T19:35:19Z",
+      "side": 1,
+      "message": "I did send this upstream once but got answers that seemed to say they didn\u0027t want to make changes for restricted networking mode especially since the way we were using it was not what they intended. I wouldn\u0027t worry about upstream. I\u0027d be in favour of removing it and not adding it back unless needed",
+      "parentUuid": "77c57f1d_a2fc212e",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fbe2751d_c16fcda5",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 2
