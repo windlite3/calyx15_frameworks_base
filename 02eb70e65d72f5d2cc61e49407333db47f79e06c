@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afe7e2b7_5b4c6c4f",
+        "filename": "packages/SystemUI/res-keyguard/layout/keyguard_num_pad_key.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-03-14T20:21:34Z",
+      "side": 1,
+      "message": "Could remove comment too?",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 25,
+        "endChar": 55
+      },
+      "revId": "02eb70e65d72f5d2cc61e49407333db47f79e06c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
