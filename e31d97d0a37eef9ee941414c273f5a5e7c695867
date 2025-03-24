@@ -92,6 +92,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "def3ed65_a426e24c",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5453,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-03-24T21:40:54Z",
+      "side": 1,
+      "message": "@olivercscott@gmail.com sounds good, mind doing a follow-up change?",
+      "parentUuid": "68d15ca8_7a6328e6",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fbe2751d_c16fcda5",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 2
@@ -157,6 +175,24 @@
       "side": 1,
       "message": "Indeed, that was the main method of allowing apps to have network access",
       "parentUuid": "39f93fd6_daab988a",
+      "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a37b0b73_3d58df0d",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 21638,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-03-24T21:40:54Z",
+      "side": 1,
+      "message": "@olivercscott@gmail.com would you mind uploading a follow-up for this as well then? Thanks!",
+      "parentUuid": "599dcdad_0d7742b8",
       "revId": "e31d97d0a37eef9ee941414c273f5a5e7c695867",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
