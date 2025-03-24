@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f757893d_29ba26b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-03-24T20:38:27Z",
+      "side": 1,
+      "message": "Matches 33438: Reapply \"Allow spoofing signingInfo for microG Companion/Services\" | https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/33438",
+      "revId": "8f8ebe106301445034296ede1e34e83891e46887",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
