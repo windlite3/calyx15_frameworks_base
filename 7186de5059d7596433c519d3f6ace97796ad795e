@@ -16,6 +16,24 @@
       "message": "Merged in AOSP, no issues noticed with Twelve so far",
       "revId": "7186de5059d7596433c519d3f6ace97796ad795e",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59f705d2_73f4d5c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000034
+      },
+      "writtenOn": "2025-03-25T19:48:29Z",
+      "side": 1,
+      "message": "This specific fix simply avoids SystemUI/soft reboot in case an app misbehaves providing media control extras, Twelve simply triggered it once when we broke something (never merged) while developing shuffle/redo actions :)",
+      "parentUuid": "1b7bf1d7_563759fe",
+      "revId": "7186de5059d7596433c519d3f6ace97796ad795e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ],
   "submitRequirementResults": [
