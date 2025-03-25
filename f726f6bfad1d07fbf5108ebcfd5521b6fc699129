@@ -16,6 +16,23 @@
       "message": "Working as expected. Could be improved but has just been for testing anyway, off by default.",
       "revId": "f726f6bfad1d07fbf5108ebcfd5521b6fc699129",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8dfafdd_4b2fa382",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-25T21:29:45Z",
+      "side": 1,
+      "message": "(This was present in our QPR1 builds.)",
+      "revId": "f726f6bfad1d07fbf5108ebcfd5521b6fc699129",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
