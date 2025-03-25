@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b7bf1d7_563759fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-25T19:27:20Z",
+      "side": 1,
+      "message": "Merged in AOSP, no issues noticed with Twelve so far",
+      "revId": "7186de5059d7596433c519d3f6ace97796ad795e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
