@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a29b04a6_afc1dcca",
+        "filename": "packages/SettingsLib/MainSwitchPreference/src/com/android/settingslib/widget/MainSwitchPreference.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-03-26T20:47:15Z",
+      "side": 1,
+      "message": "This logic is hurting my brain a bit, but what I think is happening is:\n- Often, we can override a method for when the state of something like this (MainSwitchBar) has changed; then, we do our own thing, and decide \"actually, don\u0027t change the toggle state, because something failed, so just leave it alone\" by returning false or something.\n- Here, we cannot do that. By the time they click, the state of the toggle has already been changed. So...\n- If our work fails, we set the toggle to the opposite of whatever it is, as an alternative to being able to \"eat\" / ignore the toggle change, since we don\u0027t have a way to do that.\n\nIs this correct?",
+      "range": {
+        "startLine": 78,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 13
+      },
+      "revId": "d0edb4f3574d321c62a4abdfcf7f2deea2f55324",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
