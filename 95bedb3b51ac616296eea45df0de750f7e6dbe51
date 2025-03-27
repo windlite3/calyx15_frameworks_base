@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15f22943_4bf20b90",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T14:58:03Z",
+      "side": 1,
+      "message": "lineage fix was slightly different/smaller: https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/37735",
+      "revId": "95bedb3b51ac616296eea45df0de750f7e6dbe51",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
