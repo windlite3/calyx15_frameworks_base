@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46af9c7c_56d84634",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-02T03:29:31Z",
+      "side": 1,
+      "message": "App archiving is a convenient way of testing this nowadays",
+      "revId": "6b9fddc28f1c7b2e4ccae810550312073eab24bf",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
