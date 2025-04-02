@@ -22,6 +22,30 @@
       },
       "revId": "d0edb4f3574d321c62a4abdfcf7f2deea2f55324",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c49c915d_9635df8e",
+        "filename": "packages/SettingsLib/MainSwitchPreference/src/com/android/settingslib/widget/MainSwitchPreference.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-02T02:22:58Z",
+      "side": 1,
+      "message": "This is (literally) copying the internal code and behaviour of androidx switches that \"eat\" the change if there was a failure preventing from toggling. Let me know if that answers your question",
+      "parentUuid": "a29b04a6_afc1dcca",
+      "range": {
+        "startLine": 78,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 13
+      },
+      "revId": "d0edb4f3574d321c62a4abdfcf7f2deea2f55324",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
