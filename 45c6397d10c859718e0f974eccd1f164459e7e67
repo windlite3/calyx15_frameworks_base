@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6833f2e6_8c266e51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-03T22:53:35Z",
+      "side": 1,
+      "message": "Works and code looks good to me.\n\n`dumpsys alarm` confirms that it doesn\u0027t pile up with alarms (I missed the cancelAlarm call at first).",
+      "revId": "45c6397d10c859718e0f974eccd1f164459e7e67",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
