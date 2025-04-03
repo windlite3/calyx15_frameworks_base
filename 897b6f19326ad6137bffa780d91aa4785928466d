@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f57c2c97_d408f384",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-03T22:57:46Z",
+      "side": 1,
+      "message": "As with the camera timeout change, this works and code looks good to me.",
+      "revId": "897b6f19326ad6137bffa780d91aa4785928466d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
