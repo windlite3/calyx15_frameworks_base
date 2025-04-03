@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52b7483c_2552b17d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-03T18:16:44Z",
+      "side": 1,
+      "message": "Will this cause the auto brightness toggle to disappear for existing users who have never touched the setting?\n\nI\u0027d like it to stick around for such users if possible. Otherwise, many will be confused about why it disappeared and how to bring it back.\n\nI can check.",
+      "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
