@@ -16,6 +16,24 @@
       "message": "Totally agree.",
       "revId": "3928c156ed6dd9e4bf2b39b7bbaa642cc19634a3",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01c29559_1c25d1cd",
+        "filename": "services/core/java/com/android/server/pm/ComputerEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1595,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-04T18:00:52Z",
+      "side": 1,
+      "message": "lol, you probably realize I [plagiarized you directly](https://gitlab.com/CalyxOS/platform_frameworks_base/-/commit/64c99488b02ae9f78a82fdbc9dea6c332f31ec0b#8b87de81526663530db668fedbad30d5e1e163ef_1486_1505) with that.",
+      "parentUuid": "e141e5ee_916663a9",
+      "revId": "3928c156ed6dd9e4bf2b39b7bbaa642cc19634a3",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
