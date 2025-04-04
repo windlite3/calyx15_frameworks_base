@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e141e5ee_916663a9",
+        "filename": "services/core/java/com/android/server/pm/ComputerEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1595,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-04-04T17:24:14Z",
+      "side": 1,
+      "message": "Totally agree.",
+      "revId": "3928c156ed6dd9e4bf2b39b7bbaa642cc19634a3",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
