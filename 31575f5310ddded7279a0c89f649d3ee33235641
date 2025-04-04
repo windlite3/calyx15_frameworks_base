@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55f5815d_cbe31066",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-04T08:38:37Z",
+      "side": 1,
+      "message": "https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/37734",
+      "revId": "31575f5310ddded7279a0c89f649d3ee33235641",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
