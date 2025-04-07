@@ -36,6 +36,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6269652d_e36c3a4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-07T14:55:02Z",
+      "side": 1,
+      "message": "Addressed by changing this to a default of true and adding a corresponding Settings change: https://review.calyxos.org/c/CalyxOS/platform_packages_apps_CalyxParts/+/38072",
+      "parentUuid": "4bbd74bd_7674461c",
+      "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6b3d304e_0b38e04b",
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "It\u0027s not \"flipped\" because if I flip it (false -\u003e true, true -\u003e false), the fix doesn\u0027t work.",
       "parentUuid": "6b3d304e_0b38e04b",
+      "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24e63b46_c9c112b1",
+        "filename": "packages/SystemUI/src/com/android/systemui/qs/QSPanel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-07T14:55:02Z",
+      "side": 1,
+      "message": "I changed the default to true. This means the ultimate result of this particular patch is a no-op, but it does make the default value handling clearer, so I think it\u0027s still useful.\n\nAdded this change to fix the discrepancy in Settings: https://review.calyxos.org/c/CalyxOS/platform_packages_apps_CalyxParts/+/38072",
+      "parentUuid": "33f93353_894a69a4",
       "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
