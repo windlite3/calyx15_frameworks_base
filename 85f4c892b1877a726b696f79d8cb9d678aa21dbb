@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4bbd74bd_7674461c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-07T14:10:08Z",
+      "side": 1,
+      "message": "Yes, it does cause the toggle to disappear for existing users who have never touched the setting.",
+      "parentUuid": "52b7483c_2552b17d",
+      "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6b3d304e_0b38e04b",
         "filename": "packages/SystemUI/src/com/android/systemui/qs/QSPanel.java",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2025-04-03T21:06:14Z",
       "side": 1,
       "message": "Is this flipped? It looks like this defaults to false (hiding the auto brightness button in quick settings panel) when automatic brightness is available (`mIsAutomaticBrightnessAvailable`), and showing the button when it\u0027s *not* available. Isn\u0027t that inverted, or am I reading it wrong?\n\nIf I am understanding it correctly, then flipping the defaults here may also satisfy my other comment.",
+      "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33f93353_894a69a4",
+        "filename": "packages/SystemUI/src/com/android/systemui/qs/QSPanel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-07T14:10:08Z",
+      "side": 1,
+      "message": "It\u0027s not \"flipped\" because if I flip it (false -\u003e true, true -\u003e false), the fix doesn\u0027t work.",
+      "parentUuid": "6b3d304e_0b38e04b",
       "revId": "85f4c892b1877a726b696f79d8cb9d678aa21dbb",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
