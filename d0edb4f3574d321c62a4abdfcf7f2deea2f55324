@@ -46,6 +46,30 @@
       },
       "revId": "d0edb4f3574d321c62a4abdfcf7f2deea2f55324",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc857110_fdec09ae",
+        "filename": "packages/SettingsLib/MainSwitchPreference/src/com/android/settingslib/widget/MainSwitchPreference.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-08T20:52:19Z",
+      "side": 1,
+      "message": "Marking as resolved assuming the above answers the question",
+      "parentUuid": "c49c915d_9635df8e",
+      "range": {
+        "startLine": 78,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 13
+      },
+      "revId": "d0edb4f3574d321c62a4abdfcf7f2deea2f55324",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
