@@ -23,9 +23,7 @@ import android.annotation.Nullable;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.content.res.Resources;
-import android.database.ContentObserver;
 import android.graphics.Rect;
-import android.net.Uri;
 import android.os.Bundle;
 import android.util.ArrayMap;
 import android.util.AttributeSet;
@@ -47,9 +45,6 @@ import com.android.systemui.res.R;
 import com.android.systemui.scene.shared.flag.SceneContainerFlag;
 import com.android.systemui.settings.brightness.BrightnessSliderController;
 import com.android.systemui.tuner.TunerService;
-import com.android.systemui.tuner.TunerService.Tunable;
-
-import lineageos.providers.LineageSettings;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -85,9 +80,6 @@ public class QSPanel extends LinearLayout {
 
     protected boolean mExpanded;
     protected boolean mListening;
-
-    private ContentObserver mContentObserver;
-    private boolean mIsAutomaticBrightnessAvailable = false;
 
     private final List<OnConfigurationChangedListener> mOnConfigurationChangedListeners =
             new ArrayList<>();
@@ -139,28 +131,6 @@ public class QSPanel extends LinearLayout {
         setOrientation(VERTICAL);
 
         mMovableContentStartIndex = getChildCount();
-
-        mIsAutomaticBrightnessAvailable = getResources().getBoolean(
-                com.android.internal.R.bool.config_automatic_brightness_available);
-
-        mContentObserver = new ContentObserver(null) {
-            @Override
-            public void onChange(boolean selfChange, @Nullable Uri uri) {
-                if (LineageSettings.Secure.getUriFor(
-                            LineageSettings.Secure.QS_SHOW_AUTO_BRIGHTNESS).equals(uri)
-                        && mIsAutomaticBrightnessAvailable) {
-                    updateViewVisibilityForTuningValue(mAutoBrightnessView,
-                            LineageSettings.Secure.getString(mContext.getContentResolver(),
-                                    LineageSettings.Secure.QS_SHOW_AUTO_BRIGHTNESS));
-                } else if (LineageSettings.Secure.getUriFor(
-                            LineageSettings.Secure.QS_SHOW_BRIGHTNESS_SLIDER).equals(uri)
-                        && mBrightnessView != null) {
-                    updateViewVisibilityForTuningValue(mBrightnessView,
-                            LineageSettings.Secure.getString(mContext.getContentResolver(),
-                                    LineageSettings.Secure.QS_SHOW_BRIGHTNESS_SLIDER));
-                }
-            }
-        };
     }
 
     void initialize(QSLogger qsLogger, boolean usingMediaPlayer) {
@@ -204,10 +174,6 @@ public class QSPanel extends LinearLayout {
         if (mSceneContainerEnabled) {
             updatePadding();
         }
-    }
-
-    public ContentObserver getContentObserver() {
-        return mContentObserver;
     }
 
     protected void setHorizontalContentContainerClipping() {
@@ -384,14 +350,18 @@ public class QSPanel extends LinearLayout {
         return TAG;
     }
 
-    private void updateViewVisibilityForTuningValue(View view, @Nullable String newValue) {
+    void updateViewVisibilityForTuningValue(View view, @Nullable String newValue) {
         view.setVisibility(TunerService.parseIntegerSwitch(newValue, true) ? VISIBLE : GONE);
     }
-
 
     @Nullable
     View getBrightnessView() {
         return mBrightnessView;
+    }
+
+    @Nullable
+    View getAutoBrightnessView() {
+        return mAutoBrightnessView;
     }
 
     /**
