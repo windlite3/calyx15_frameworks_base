@@ -16,6 +16,24 @@
       "message": "This conflicts with https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/38438 now, which is the preferable fix?",
       "revId": "074a41d1398e880fc94e86a7e9c9bb242e2016fa",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a143744_cfc47abf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-16T15:39:50Z",
+      "side": 1,
+      "message": "The other one also fixes secondary users but doesn\u0027t have an issue that was assigned to current milestone etc. Other one could be rebased and merged subsequently to not block feature build",
+      "parentUuid": "609ab86f_49105545",
+      "revId": "074a41d1398e880fc94e86a7e9c9bb242e2016fa",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
