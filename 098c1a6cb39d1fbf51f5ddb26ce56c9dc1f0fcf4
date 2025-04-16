@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96a56b40_650abc18",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 604,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-16T17:49:10Z",
+      "side": 1,
+      "message": "Already imported.\n\n```suggestion\n```",
+      "range": {
+        "startLine": 603,
+        "startChar": 0,
+        "endLine": 604,
+        "endChar": 2
+      },
+      "revId": "098c1a6cb39d1fbf51f5ddb26ce56c9dc1f0fcf4",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
