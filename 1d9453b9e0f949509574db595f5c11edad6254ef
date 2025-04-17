@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d53d2c8c_7ce2a2e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-17T05:13:14Z",
+      "side": 1,
+      "message": "Appears to fix the mic \"in use\" issue. It\u0027s one of the changes between android-15.0.0_r14 and android-15.0.0_r26, but it\u0027s not present in QPR2 for some reason.",
+      "revId": "1d9453b9e0f949509574db595f5c11edad6254ef",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
