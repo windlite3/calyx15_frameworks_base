@@ -33,6 +33,24 @@
       "message": "https://review.lineageos.org/c/LineageOS/android_frameworks_base/+/427593/comments/2627e2a3_cc584e95\n\nGood habit to upload things like this to Lineage first since Lineage devs have great insights.\n\nThis change was reverted and reapplied differently for security reasons I guess. Mic access indicator is broken for security reasons. Haven\u0027t wrapped my head around it yet.",
       "revId": "1d9453b9e0f949509574db595f5c11edad6254ef",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f856f79_f36306b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-20T16:01:30Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "82416c6e_258a371b",
+      "revId": "1d9453b9e0f949509574db595f5c11edad6254ef",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ],
   "submitRequirementResults": [
