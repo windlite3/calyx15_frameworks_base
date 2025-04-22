@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54ca9f10_e8d68534",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T19:05:48Z",
+      "side": 1,
+      "message": "The movement of code from KeyguardPINView.java to KeyguardPinViewController.java is in order to have access to `mSelectedUserInteractor.getSelectedUserId()` to know which user we are working with?",
+      "revId": "19a7228f4f2301bbf3766156c9456959627818c1",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
