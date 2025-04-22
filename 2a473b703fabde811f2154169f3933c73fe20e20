@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7801389d_47d583c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T19:40:41Z",
+      "side": 1,
+      "message": "Works: brightness slider and auto brightness settings are independent between main user and a secondary user, and they are reflected as expected after user switches.",
+      "revId": "2a473b703fabde811f2154169f3933c73fe20e20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
