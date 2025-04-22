@@ -69,6 +69,30 @@
       },
       "revId": "ab5395ce0859e02154c44c72a3ad30c6930d0867",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed59710d_5c3af2f1",
+        "filename": "services/core/java/com/android/server/pm/ComputerEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1557,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-22T19:19:22Z",
+      "side": 1,
+      "message": "I believe so. Was needed for some CTS tests which is unsurprising since we hide hidden apps from everything (even if they declare MATCH_UNINSTALLED_PACKAGES) except for the system directly",
+      "parentUuid": "55857b00_24ef8d49",
+      "range": {
+        "startLine": 1543,
+        "startChar": 0,
+        "endLine": 1557,
+        "endChar": 17
+      },
+      "revId": "ab5395ce0859e02154c44c72a3ad30c6930d0867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
