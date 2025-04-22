@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb266a34_3d56e04c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T19:13:47Z",
+      "side": 1,
+      "message": "```suggestion\nfixup! Hide hidden apps from all apps except system\n\nAllow device admins to see hidden apps as well.\n```",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 2
+      },
+      "revId": "ab5395ce0859e02154c44c72a3ad30c6930d0867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55857b00_24ef8d49",
+        "filename": "services/core/java/com/android/server/pm/ComputerEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1557,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T19:13:47Z",
+      "side": 1,
+      "message": "What does this top segment do? Does this allow apps that aren\u0027t even active device admins yet, to see hidden apps?",
+      "range": {
+        "startLine": 1543,
+        "startChar": 0,
+        "endLine": 1557,
+        "endChar": 17
+      },
+      "revId": "ab5395ce0859e02154c44c72a3ad30c6930d0867",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
