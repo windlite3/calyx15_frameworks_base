@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bf5329a_f95e0622",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T20:09:35Z",
+      "side": 1,
+      "message": "Works: quick settings usability on lock screen is independent between main user and a secondary user. The behavior is reflected as expected after user switches.",
+      "revId": "27296348f80cdcef99233a1dbae3a1670cfff24f",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
