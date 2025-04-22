@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc701b0b_f20daa42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T20:32:29Z",
+      "side": 1,
+      "message": "Looks okay to me. I don\u0027t have gloves available to test.",
+      "revId": "b34603101a8e52e970e60a6d3de80e9749f5fc28",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
