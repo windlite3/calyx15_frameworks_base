@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ade135dd_930d2aad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T19:43:48Z",
+      "side": 1,
+      "message": "Works: quick pulldown option under Settings \u003e System bar affects main user and secondary users independently and is reflected as expected on user switches.",
+      "revId": "af4711c681f8bad33cd767b70938721f9370e5ed",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
