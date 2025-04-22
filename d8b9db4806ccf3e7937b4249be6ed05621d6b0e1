@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1d353fb_872bbf85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T20:19:53Z",
+      "side": 1,
+      "message": "With this change, pre-existing secondary users can no longer back up, presumably because they never got initialized with backup enabled, and now the isBackupActivatedForUser method no longer returns `true` so readily.\n\n`D BackupRequester: Neither files nor app backup enabled, do nothing.`",
+      "revId": "d8b9db4806ccf3e7937b4249be6ed05621d6b0e1",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
