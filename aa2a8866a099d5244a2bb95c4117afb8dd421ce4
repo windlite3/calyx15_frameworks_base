@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48799df1_078d9870",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-22T19:21:51Z",
+      "side": 1,
+      "message": "Hopefully there is a way to accomplish this that doesn\u0027t allow inactive device admins to have extra access they haven\u0027t yet been granted. I\u0027m not sure how to do that since I haven\u0027t run any of the affected tests, but it\u0027s worth exploring further.",
+      "revId": "aa2a8866a099d5244a2bb95c4117afb8dd421ce4",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
