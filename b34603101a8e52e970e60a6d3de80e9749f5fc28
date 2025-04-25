@@ -16,6 +16,24 @@
       "message": "Looks okay to me. I don\u0027t have gloves available to test.",
       "revId": "b34603101a8e52e970e60a6d3de80e9749f5fc28",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8ca42ea_12a8a86a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-25T17:26:26Z",
+      "side": 1,
+      "message": "Same",
+      "parentUuid": "dc701b0b_f20daa42",
+      "revId": "b34603101a8e52e970e60a6d3de80e9749f5fc28",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
