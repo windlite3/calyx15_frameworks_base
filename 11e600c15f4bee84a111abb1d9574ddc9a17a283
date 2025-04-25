@@ -16,6 +16,24 @@
       "message": "If the device config is set somehow, that\u0027d mean it\u0027ll ignore the Lineage Setting, which would be confusing.\n\nI don\u0027t see how you\u0027d set it apart from manually, but regardless, why not just reda from LineageSettings only anyways?",
       "revId": "11e600c15f4bee84a111abb1d9574ddc9a17a283",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05dd21b0_dae033a9",
+        "filename": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-25T21:30:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b53121e0_933b9d83",
+      "revId": "11e600c15f4bee84a111abb1d9574ddc9a17a283",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
