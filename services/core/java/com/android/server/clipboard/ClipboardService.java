@@ -103,6 +103,8 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.function.Consumer;
 
+import lineageos.providers.LineageSettings;
+
 /**
  * Implementation of the clipboard for copy and paste.
  * <p>
@@ -619,17 +621,17 @@ public class ClipboardService extends SystemService {
                                     intendingUid,
                                     userIdDeviceId);
                     mClipboardClearHandler.sendMessageDelayed(clearMessage,
-                            getTimeoutForAutoClear());
+                            getTimeoutForAutoClear(userId));
                 }
             } finally {
                 Binder.restoreCallingIdentity(oldIdentity);
             }
         }
 
-        private long getTimeoutForAutoClear() {
-            return DeviceConfig.getLong(DeviceConfig.NAMESPACE_CLIPBOARD,
-                    PROPERTY_AUTO_CLEAR_TIMEOUT,
-                    DEFAULT_CLIPBOARD_TIMEOUT_MILLIS);
+        private long getTimeoutForAutoClear(@UserIdInt int userId) {
+            return LineageSettings.Secure.getLongForUser(getContext().getContentResolver(),
+                    LineageSettings.Secure.CLIPBOARD_AUTO_CLEAR_TIMEOUT, DEFAULT_CLIPBOARD_TIMEOUT_MILLIS,
+                    userId);
         }
 
         @Override
