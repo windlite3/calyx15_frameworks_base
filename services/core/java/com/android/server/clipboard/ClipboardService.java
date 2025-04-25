@@ -96,12 +96,15 @@ import com.android.server.SystemService;
 import com.android.server.UiThread;
 import com.android.server.companion.virtual.VirtualDeviceManagerInternal;
 import com.android.server.contentcapture.ContentCaptureManagerInternal;
+import com.android.server.pm.UserManagerInternal;
 import com.android.server.uri.UriGrantsManagerInternal;
 import com.android.server.wm.WindowManagerInternal;
 
 import java.util.HashSet;
 import java.util.List;
 import java.util.function.Consumer;
+
+import lineageos.providers.LineageSettings;
 
 /**
  * Implementation of the clipboard for copy and paste.
@@ -488,6 +491,8 @@ public class ClipboardService extends SystemService {
 
         private final Handler mClipboardClearHandler = new ClipboardClearHandler(
                 mWorkerHandler.getLooper());
+        private final UserManagerInternal mUserManagerInternal =
+                LocalServices.getService(UserManagerInternal.class);
 
         @Override
         public boolean onTransact(int code, Parcel data, Parcel reply, int flags)
@@ -619,17 +624,21 @@ public class ClipboardService extends SystemService {
                                     intendingUid,
                                     userIdDeviceId);
                     mClipboardClearHandler.sendMessageDelayed(clearMessage,
-                            getTimeoutForAutoClear());
+                            getTimeoutForAutoClear(userId));
                 }
             } finally {
                 Binder.restoreCallingIdentity(oldIdentity);
             }
         }
 
-        private long getTimeoutForAutoClear() {
-            return DeviceConfig.getLong(DeviceConfig.NAMESPACE_CLIPBOARD,
+        private long getTimeoutForAutoClear(@UserIdInt int userId) {
+            final int parentUserId = mUserManagerInternal.getProfileParentId(userId);
+            final long deviceConfigTimeout = DeviceConfig.getLong(DeviceConfig.NAMESPACE_CLIPBOARD,
                     PROPERTY_AUTO_CLEAR_TIMEOUT,
                     DEFAULT_CLIPBOARD_TIMEOUT_MILLIS);
+            return LineageSettings.Secure.getLongForUser(getContext().getContentResolver(),
+                    LineageSettings.Secure.CLIPBOARD_AUTO_CLEAR_TIMEOUT, deviceConfigTimeout,
+                    parentUserId);
         }
 
         @Override
