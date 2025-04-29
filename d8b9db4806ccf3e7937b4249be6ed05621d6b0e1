@@ -16,6 +16,24 @@
       "message": "With this change, pre-existing secondary users can no longer back up, presumably because they never got initialized with backup enabled, and now the isBackupActivatedForUser method no longer returns `true` so readily.\n\n`D BackupRequester: Neither files nor app backup enabled, do nothing.`",
       "revId": "d8b9db4806ccf3e7937b4249be6ed05621d6b0e1",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ac2e53d_7c24ae46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-29T22:39:25Z",
+      "side": 1,
+      "message": "Ideally, I wish that it could be done from Seedvault\u0027s toggle directly\nhttps://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/29919/comments/1523d5d2_242663ec\nhttps://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/29919/comments/a947bec2_b1618525\n\nThat said, I don\u0027t see a way to handle this scenario without a migration. Do you have some suggestions?",
+      "parentUuid": "c1d353fb_872bbf85",
+      "revId": "d8b9db4806ccf3e7937b4249be6ed05621d6b0e1",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
