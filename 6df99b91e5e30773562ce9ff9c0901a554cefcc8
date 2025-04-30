@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58247a0a_cdd1ca1a",
+        "filename": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-04-30T17:52:54Z",
+      "side": 1,
+      "message": "Seems like it would make sense to fall back to the DeviceConfig value (previous behavior), and *then* finally to the DEFAULT_CLIPBOARD_TIMEOUT_MS. Any reason not to?",
+      "revId": "6df99b91e5e30773562ce9ff9c0901a554cefcc8",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
