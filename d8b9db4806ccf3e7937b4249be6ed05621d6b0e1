@@ -52,6 +52,24 @@
       "parentUuid": "5ac2e53d_7c24ae46",
       "revId": "d8b9db4806ccf3e7937b4249be6ed05621d6b0e1",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8293bc87_5ed11d59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-04-30T14:38:36Z",
+      "side": 1,
+      "message": "Calyx-sdk should be an ok candidate",
+      "parentUuid": "d8c61893_1752bc1b",
+      "revId": "d8b9db4806ccf3e7937b4249be6ed05621d6b0e1",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
