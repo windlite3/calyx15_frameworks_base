@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48e252d9_0ab3abd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-05-19T20:33:30Z",
+      "side": 1,
+      "message": "Tested with Orbot as an always-on VPN. Without this, it gets killed and isn\u0027t working after that + notification shows that the always-on VPN is disconnected. With it, it gets killed but restarts and is still working fine.",
+      "revId": "684cbd621e0194853934cb9bff77965e283c2630",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
