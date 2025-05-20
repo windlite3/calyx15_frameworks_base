@@ -34,6 +34,23 @@
       "parentUuid": "58247a0a_cdd1ca1a",
       "revId": "6df99b91e5e30773562ce9ff9c0901a554cefcc8",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1d0e975_a678a231",
+        "filename": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-05-20T16:58:19Z",
+      "side": 1,
+      "message": "Just noticed this is LineageSettings.System instead of LineageSettings.Secure. The Settings-side change uses a secure setting, and this doesn\u0027t work. The calyx-sdk change uses System also though.\n\nBut shouldn\u0027t it be Secure? The AOSP paradigm (at least from code comments) is that Secure table is for things that [the user has to modify via the UI of a system app](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/android/provider/Settings.java;l\u003d6938-6942;drc\u003d61197364367c9e404c7da6900658f1b16c42d0da).",
+      "revId": "6df99b91e5e30773562ce9ff9c0901a554cefcc8",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
