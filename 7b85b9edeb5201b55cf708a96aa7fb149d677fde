@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40994c3f_a22ca983",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-05-20T22:37:00Z",
+      "side": 1,
+      "message": "I changed this a bit so that the setting didn\u0027t need to be read for each touch.",
+      "revId": "7b85b9edeb5201b55cf708a96aa7fb149d677fde",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
