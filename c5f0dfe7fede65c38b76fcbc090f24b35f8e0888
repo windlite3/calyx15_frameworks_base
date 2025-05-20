@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d9e96c3_10be95a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-05-20T23:06:18Z",
+      "side": 1,
+      "message": "Verified via debugger that obtaining parent user ID works this way, and this doesn\u0027t crash. Virtual device does not support high touch sensitivity though.",
+      "revId": "c5f0dfe7fede65c38b76fcbc090f24b35f8e0888",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
