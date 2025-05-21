@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2e72154_1b45eb8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-05-21T12:38:33Z",
+      "side": 1,
+      "message": "Work profiles now use the timeout of their parent.",
+      "revId": "e513d5cefb3553ac6b99ad6ff6ff050f16e026c1",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
