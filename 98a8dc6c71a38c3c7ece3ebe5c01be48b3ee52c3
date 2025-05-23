@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d11217d_fec41a13",
+        "filename": "packages/SystemUI/src/com/android/systemui/log/dagger/SimLog.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-05-23T17:34:16Z",
+      "side": 1,
+      "message": "Not sure what happened here",
+      "revId": "98a8dc6c71a38c3c7ece3ebe5c01be48b3ee52c3",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
