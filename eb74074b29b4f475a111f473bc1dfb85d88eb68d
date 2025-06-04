@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b28b0be7_8ed5c76f",
+        "filename": "packages/SystemUI/multivalentTests/src/com/android/systemui/qs/tiles/QuickAccessWalletTileTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-06-04T15:11:17Z",
+      "side": 0,
+      "message": "Strange seeing this here",
+      "revId": "eb74074b29b4f475a111f473bc1dfb85d88eb68d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
