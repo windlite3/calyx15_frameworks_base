@@ -24,7 +24,6 @@ import android.transition.Transition
 import android.transition.TransitionListenerAdapter
 import android.transition.TransitionSet
 import android.transition.TransitionValues
-import android.util.Log
 import android.view.View
 import android.view.ViewGroup
 import android.view.ViewTreeObserver.OnPreDrawListener
@@ -35,6 +34,9 @@ import com.android.systemui.keyguard.ui.view.layout.blueprints.transitions.Intra
 import com.android.systemui.keyguard.ui.view.layout.sections.transitions.ClockSizeTransition.SmartspaceMoveTransition.Companion.STATUS_AREA_MOVE_DOWN_MILLIS
 import com.android.systemui.keyguard.ui.view.layout.sections.transitions.ClockSizeTransition.SmartspaceMoveTransition.Companion.STATUS_AREA_MOVE_UP_MILLIS
 import com.android.systemui.keyguard.ui.viewmodel.KeyguardClockViewModel
+import com.android.systemui.log.LogBuffer
+import com.android.systemui.log.core.Logger
+import com.android.systemui.plugins.clocks.ClockLogger.Companion.getVisText
 import com.android.systemui.res.R
 import com.android.systemui.shared.R as sharedR
 import com.google.android.material.math.MathUtils
@@ -48,19 +50,22 @@ internal fun View.setRect(rect: Rect) =
 class ClockSizeTransition(
     config: IntraBlueprintTransition.Config,
     clockViewModel: KeyguardClockViewModel,
+    logBuffer: LogBuffer,
 ) : TransitionSet() {
+
     init {
         ordering = ORDERING_TOGETHER
         if (config.type != Type.SmartspaceVisibility) {
-            addTransition(ClockFaceOutTransition(config, clockViewModel))
-            addTransition(ClockFaceInTransition(config, clockViewModel))
+            addTransition(ClockFaceOutTransition(config, clockViewModel, logBuffer))
+            addTransition(ClockFaceInTransition(config, clockViewModel, logBuffer))
         }
-        addTransition(SmartspaceMoveTransition(config, clockViewModel))
+
+        addTransition(SmartspaceMoveTransition(config, clockViewModel, logBuffer))
     }
 
-    abstract class VisibilityBoundsTransition() : Transition() {
+    abstract class VisibilityBoundsTransition(logBuffer: LogBuffer) : Transition() {
+        protected val logger = Logger(logBuffer, this::class.simpleName!!)
         abstract val captureSmartspace: Boolean
-        protected val TAG = this::class.simpleName!!
 
         override fun captureEndValues(transition: TransitionValues) = captureValues(transition)
 
@@ -80,7 +85,9 @@ class ClockSizeTransition(
                 parent.findViewById<View>(sharedR.id.bc_smartspace_view)
                     ?: parent.findViewById<View>(R.id.keyguard_slice_view)
             if (targetSSView == null) {
-                Log.e(TAG, "Failed to find smartspace equivalent target under $parent")
+                logger.e({ "Failed to find smartspace equivalent target under $str1" }) {
+                    str1 = "$parent"
+                }
                 return
             }
             transition.values[SMARTSPACE_BOUNDS] = targetSSView.getRect()
@@ -143,6 +150,7 @@ class ClockSizeTransition(
             endValues: TransitionValues?,
         ): Animator? {
             if (startValues == null || endValues == null) {
+<<<<<<< HEAD
                 Log.w(
                     TAG,
                     "Couldn't create animator: startValues=$startValues; endValues=$endValues",
@@ -164,10 +172,39 @@ class ClockSizeTransition(
                             "alpha: ${from.alpha} -> ${to.alpha}; " +
                             "bounds: ${from.bounds} -> ${to.bounds}; ",
                     )
+=======
+                logger.w({ "Couldn't create animator: startValues=$str1; endValues=$str2" }) {
+                    str1 = "$startValues"
+                    str2 = "$endValues"
+>>>>>>> android-16.0.0_r1
                 }
                 return null
             }
 
+<<<<<<< HEAD
+=======
+            val from = Target.fromStart(startValues)
+            val to = Target.fromEnd(endValues)
+            initTargets(from, to)
+            mutateTargets(from, to)
+
+            if (from.isVisible == to.isVisible && from.bounds.equals(to.bounds)) {
+                logger.w({
+                    "Skipping no-op transition: $str1; " +
+                        "vis: ${getVisText(int1)} -> ${getVisText(int2)}; " +
+                        "alpha: $str2; bounds: $str3; "
+                }) {
+                    str1 = "${to.view}"
+                    int1 = from.visibility
+                    int2 = to.visibility
+                    str2 = "${from.alpha} -> ${to.alpha}"
+                    str3 = "${from.bounds} -> ${to.bounds}"
+                }
+
+                return null
+            }
+
+>>>>>>> android-16.0.0_r1
             val sendToBack = from.isVisible && !to.isVisible
             fun lerp(start: Int, end: Int, fract: Float): Int =
                 MathUtils.lerp(start.toFloat(), end.toFloat(), fract).toInt()
@@ -179,6 +216,7 @@ class ClockSizeTransition(
                     lerp(from.bounds.bottom, to.bounds.bottom, fract),
                 )
 
+<<<<<<< HEAD
             fun assignAnimValues(src: String, fract: Float, vis: Int? = null) {
                 mutateTargets(from, to)
                 val bounds = computeBounds(fract)
@@ -190,11 +228,36 @@ class ClockSizeTransition(
                     )
                 }
 
+=======
+            fun assignAnimValues(
+                src: String,
+                fract: Float,
+                vis: Int? = null,
+                log: Boolean = false,
+            ) {
+                mutateTargets(from, to)
+                val bounds = computeBounds(fract)
+                val alpha = MathUtils.lerp(from.alpha, to.alpha, fract)
+                if (log) {
+                    logger.i({
+                        "$str1: $str2; fract=$int1%; alpha=$double1; " +
+                            "vis=${getVisText(int2)}; bounds=$str3;"
+                    }) {
+                        str1 = src
+                        str2 = "${to.view}"
+                        int1 = (fract * 100).toInt()
+                        double1 = alpha.toDouble()
+                        int2 = vis ?: View.VISIBLE
+                        str3 = "$bounds"
+                    }
+                }
+>>>>>>> android-16.0.0_r1
                 to.view.setVisibility(vis ?: View.VISIBLE)
                 to.view.setAlpha(alpha)
                 to.view.setRect(bounds)
             }
 
+<<<<<<< HEAD
             if (DEBUG) {
                 Log.i(
                     TAG,
@@ -203,6 +266,17 @@ class ClockSizeTransition(
                         "alpha: ${from.alpha} -> ${to.alpha}; " +
                         "bounds: ${from.bounds} -> ${to.bounds}; ",
                 )
+=======
+            logger.i({
+                "transitioning: $str1; vis: ${getVisText(int1)} -> ${getVisText(int2)}; " +
+                    "alpha: $str2; bounds: $str3;"
+            }) {
+                str1 = "${to.view}"
+                int1 = from.visibility
+                int2 = to.visibility
+                str2 = "${from.alpha} -> ${to.alpha}"
+                str3 = "${from.bounds} -> ${to.bounds}"
+>>>>>>> android-16.0.0_r1
             }
 
             return ValueAnimator.ofFloat(0f, 1f).also { anim ->
@@ -210,7 +284,7 @@ class ClockSizeTransition(
                 // predraw listener. This is suboptimal but prevents issues with layout passes
                 // overwriting the animation for individual frames.
                 val predrawCallback = OnPreDrawListener {
-                    assignAnimValues("predraw", anim.animatedFraction)
+                    assignAnimValues("predraw", anim.animatedFraction, log = false)
                     return@OnPreDrawListener true
                 }
 
@@ -229,17 +303,29 @@ class ClockSizeTransition(
                 val listener =
                     object : AnimatorListenerAdapter() {
                         override fun onAnimationStart(anim: Animator) {
+<<<<<<< HEAD
                             assignAnimValues("start", 0f, from.visibility)
                         }
 
                         override fun onAnimationEnd(anim: Animator) {
                             assignAnimValues("end", 1f, to.visibility)
+=======
+                            assignAnimValues("start", 0f, from.visibility, log = true)
+                        }
+
+                        override fun onAnimationEnd(anim: Animator) {
+                            assignAnimValues("end", 1f, to.visibility, log = true)
+>>>>>>> android-16.0.0_r1
                             if (sendToBack) to.view.translationZ = 0f
                         }
                     }
 
                 anim.addListener(listener)
+<<<<<<< HEAD
                 assignAnimValues("init", 0f, from.visibility)
+=======
+                assignAnimValues("init", 0f, from.visibility, log = true)
+>>>>>>> android-16.0.0_r1
             }
         }
 
@@ -256,7 +342,8 @@ class ClockSizeTransition(
     abstract class ClockFaceTransition(
         config: IntraBlueprintTransition.Config,
         val viewModel: KeyguardClockViewModel,
-    ) : VisibilityBoundsTransition() {
+        logBuffer: LogBuffer,
+    ) : VisibilityBoundsTransition(logBuffer) {
         protected abstract val isLargeClock: Boolean
         protected abstract val smallClockMoveScale: Float
         override val captureSmartspace
@@ -265,16 +352,24 @@ class ClockSizeTransition(
         protected fun addTargets() {
             if (isLargeClock) {
                 viewModel.currentClock.value?.let {
-                    if (DEBUG) Log.i(TAG, "Adding large clock views: ${it.largeClock.layout.views}")
+                    logger.i({ "Adding large clock views: $str1" }) {
+                        str1 = "${it.largeClock.layout.views}"
+                    }
                     it.largeClock.layout.views.forEach { addTarget(it) }
                 }
                     ?: run {
-                        Log.e(TAG, "No large clock set, falling back")
+                        logger.e("No large clock set, falling back")
                         addTarget(customR.id.lockscreen_clock_view_large)
                     }
+                if (com.android.systemui.shared.Flags.clockReactiveSmartspaceLayout()) {
+                    addTarget(sharedR.id.date_smartspace_view_large)
+                }
             } else {
-                if (DEBUG) Log.i(TAG, "Adding small clock")
+                logger.i("Adding small clock")
                 addTarget(customR.id.lockscreen_clock_view)
+                if (!viewModel.dateWeatherBelowSmallClock()) {
+                    addTarget(sharedR.id.date_smartspace_view)
+                }
             }
         }
 
@@ -294,7 +389,11 @@ class ClockSizeTransition(
                 from.bounds.top = to.bounds.top - ssTranslation
                 from.bounds.bottom = to.bounds.bottom - ssTranslation
             } else {
+<<<<<<< HEAD
                 Log.e(TAG, "initTargets: smallClock received no smartspace bounds")
+=======
+                logger.e("initTargets: smallClock received no smartspace bounds")
+>>>>>>> android-16.0.0_r1
             }
         }
     }
@@ -302,7 +401,8 @@ class ClockSizeTransition(
     class ClockFaceInTransition(
         config: IntraBlueprintTransition.Config,
         viewModel: KeyguardClockViewModel,
-    ) : ClockFaceTransition(config, viewModel) {
+        logBuffer: LogBuffer,
+    ) : ClockFaceTransition(config, viewModel, logBuffer) {
         override val isLargeClock = viewModel.isLargeClockVisible.value
         override val smallClockMoveScale = CLOCK_IN_MILLIS / STATUS_AREA_MOVE_DOWN_MILLIS.toFloat()
 
@@ -323,7 +423,8 @@ class ClockSizeTransition(
     class ClockFaceOutTransition(
         config: IntraBlueprintTransition.Config,
         viewModel: KeyguardClockViewModel,
-    ) : ClockFaceTransition(config, viewModel) {
+        logBuffer: LogBuffer,
+    ) : ClockFaceTransition(config, viewModel, logBuffer) {
         override val isLargeClock = !viewModel.isLargeClockVisible.value
         override val smallClockMoveScale = CLOCK_OUT_MILLIS / STATUS_AREA_MOVE_UP_MILLIS.toFloat()
 
@@ -342,7 +443,12 @@ class ClockSizeTransition(
     class SmartspaceMoveTransition(
         val config: IntraBlueprintTransition.Config,
         val viewModel: KeyguardClockViewModel,
+<<<<<<< HEAD
     ) : VisibilityBoundsTransition() {
+=======
+        logBuffer: LogBuffer,
+    ) : VisibilityBoundsTransition(logBuffer) {
+>>>>>>> android-16.0.0_r1
         private val isLargeClock = viewModel.isLargeClockVisible.value
         override val captureSmartspace = false
 
@@ -350,7 +456,9 @@ class ClockSizeTransition(
             duration =
                 if (isLargeClock) STATUS_AREA_MOVE_UP_MILLIS else STATUS_AREA_MOVE_DOWN_MILLIS
             interpolator = Interpolators.EMPHASIZED
-            addTarget(sharedR.id.date_smartspace_view)
+            if (viewModel.dateWeatherBelowSmallClock()) {
+                addTarget(sharedR.id.date_smartspace_view)
+            }
             addTarget(sharedR.id.bc_smartspace_view)
 
             // Notifications normally and media on split shade needs to be moved
@@ -361,7 +469,11 @@ class ClockSizeTransition(
         override fun initTargets(from: Target, to: Target) {
             // If view is changing visibility, hold it in place
             if (from.isVisible == to.isVisible) return
+<<<<<<< HEAD
             if (DEBUG) Log.i(TAG, "Holding position of ${to.view.id}")
+=======
+            logger.i({ "Holding position of $int1" }) { int1 = to.view.id }
+>>>>>>> android-16.0.0_r1
 
             if (from.isVisible) {
                 to.bounds.set(from.bounds)
@@ -382,9 +494,5 @@ class ClockSizeTransition(
             const val STATUS_AREA_MOVE_UP_MILLIS = 967L
             const val STATUS_AREA_MOVE_DOWN_MILLIS = 467L
         }
-    }
-
-    companion object {
-        val DEBUG = false
     }
 }
