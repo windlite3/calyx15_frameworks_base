@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f17db139_d906f5c3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-11T18:55:40Z",
+      "side": 1,
+      "message": "This is incorrect, just reverted because of conflicts and potentially upstream fixed it",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 2
+      },
+      "revId": "723cceded38011abf2a949f8f7365eb816590a95",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
