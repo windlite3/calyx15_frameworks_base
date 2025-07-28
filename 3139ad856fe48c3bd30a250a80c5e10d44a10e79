@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6a2bd4e_8bf5f50d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T19:15:32Z",
+      "side": 1,
+      "message": "I believe this fixes a build failure or a crash. Wish I would have marked it more appropriately. But my daily driver build has this change, and building worked fine, and the firewall is working fine.",
+      "revId": "3139ad856fe48c3bd30a250a80c5e10d44a10e79",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
