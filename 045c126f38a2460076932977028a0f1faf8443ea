@@ -34,6 +34,24 @@
       "parentUuid": "ebf801df_ba79e1e0",
       "revId": "045c126f38a2460076932977028a0f1faf8443ea",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "093f7538_11c6b3ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T19:12:14Z",
+      "side": 1,
+      "message": "From [this comment](https://review.calyxos.org/c/CalyxOS/platform_frameworks_base/+/24460/comments/f6096712_d07ac805):\n\u003e Worked for me with a test where I installed an app in a secondary user, then uninstalled it from Owner via Settings \u003e Apps \u003e (app) \u003e 3-dot menu \u003e Uninstall for all users.\n\nWell, there were probably other changes too, since it is working just fine for me, installing an app in a secondary user that had never been installed in the primary, and then removing it from Settings.\n\nIf we find some other broken condition we can go from there. For now this seems fine, no action needed after this revert.",
+      "parentUuid": "5f1b0de8_67bf1b00",
+      "revId": "045c126f38a2460076932977028a0f1faf8443ea",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
