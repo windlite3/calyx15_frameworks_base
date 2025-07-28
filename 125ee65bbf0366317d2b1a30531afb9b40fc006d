@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c0c22ca_edefd105",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T18:51:15Z",
+      "side": 1,
+      "message": "Should be okay to revert this and add in this (once tested): https://review.calyxos.org/c/CalyxOS/vendor_calyx/+/40973",
+      "revId": "125ee65bbf0366317d2b1a30531afb9b40fc006d",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
