@@ -16,6 +16,24 @@
       "message": "I don\u0027t understand what the reverted change was about at all.\n\nDo you know anything about it? What exactly did it fix and how could that be tested?\n\nProvisional +2, meanwhile; please feel free to submit if you think it\u0027s fine.",
       "revId": "929d9e43fa16f0800ccbd15338fbb3614d37e539",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cb3f14e_24fd1569",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-07-28T22:03:01Z",
+      "side": 1,
+      "message": "The original issue was https://gitlab.com/LineageOS/issues/android/-/issues/8002",
+      "parentUuid": "943b2518_9d6f1280",
+      "revId": "929d9e43fa16f0800ccbd15338fbb3614d37e539",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
