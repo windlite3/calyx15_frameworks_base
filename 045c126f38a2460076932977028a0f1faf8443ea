@@ -16,6 +16,24 @@
       "message": "This should be fine. I tested \"Uninstall for all users\" on my daily driver with an app present in multiple users/profiles, and it worked fine, so upstream probably fixed something.",
       "revId": "045c126f38a2460076932977028a0f1faf8443ea",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f1b0de8_67bf1b00",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T19:02:56Z",
+      "side": 1,
+      "message": "Changed my mind... After looking at code, this looks like it would still crash under the right conditions (uninstalling an app that is *not* installed in the user, i.e. only in a secondary user). I wish my commit message had been more specific or linked to an issue.\n\nI will verify and try to adapt the fix if needed.",
+      "parentUuid": "ebf801df_ba79e1e0",
+      "revId": "045c126f38a2460076932977028a0f1faf8443ea",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
