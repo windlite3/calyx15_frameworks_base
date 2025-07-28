@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebf801df_ba79e1e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T15:51:25Z",
+      "side": 1,
+      "message": "This should be fine. I tested \"Uninstall for all users\" on my daily driver with an app present in multiple users/profiles, and it worked fine, so upstream probably fixed something.",
+      "revId": "045c126f38a2460076932977028a0f1faf8443ea",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
