@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "943b2518_9d6f1280",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T18:58:20Z",
+      "side": 1,
+      "message": "I don\u0027t understand what the reverted change was about at all.\n\nDo you know anything about it? What exactly did it fix and how could that be tested?\n\nProvisional +2, meanwhile; please feel free to submit if you think it\u0027s fine.",
+      "revId": "929d9e43fa16f0800ccbd15338fbb3614d37e539",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
