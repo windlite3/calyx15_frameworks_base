@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17fa69a8_c3797ea1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000062
+      },
+      "writtenOn": "2025-07-28T18:53:51Z",
+      "side": 1,
+      "message": "\"Fixed upstream\" sounds fine to me then.",
+      "revId": "911f6a2293c74e6c672d50bc9b1dd66d74da2394",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
